@@ -1,9 +1,18 @@
 {
-  "generated_at": "2026-12-21T13:08:44.000Z",
+  "generated_at": "2026-12-21T13:10:34.000Z",
   "companies": [
     {
       "id": "deepseek",
       "news": [
+        {
+          "date": "2026-12-17",
+          "category": "partnership",
+          "title": "Docker Sandboxes add built-in inference for DeepSeek 4.1 Flash",
+          "source": "Docker blog",
+          "url": "https://www.docker.com/blog/docker-sandboxes-built-in-inference/",
+          "summary": "On 17 December 2026 Docker launched built-in sandbox inference with no external API keys, listing DeepSeek 4.1 Flash alongside GLM 5.3 and Kimi K3.1 Pro, plus a $20/month sbx+ plan that includes $30 of inference credit.",
+          "sales_relevance": "Docker is now a distribution and serving layer for DeepSeek Flash, which is both a competitive inference host and a sign of rising Flash-1214 serving demand Modular can attach to."
+        },
         {
           "date": "2026-12-16",
           "category": "product_launch",
@@ -30,21 +39,21 @@
           "url": "https://github.com/deepseek-ai/DeepInfer",
           "summary": "DeepSeek’s DeepInfer README dated 28 November 2026 reports fused attention and related kernels for Huawei Ascend 950DT NPUs plus decode-speed work on NVIDIA SM100 GPUs, with refreshed prefill/decode benchmarks. The open-source engine still targets DeepSeek-V4.1-Flash-1017 for offline serving.",
           "sales_relevance": "Customers serving V4.1-Flash on NVIDIA Blackwell or Ascend already have a first-party engine to compare against Modular on latency, batching, and PD-disaggregation."
-        },
-        {
-          "date": "2026-10-31",
-          "category": "product_launch",
-          "title": "DeepSeek open-sources dsh-superagent, a proactive coding-agent prototype",
-          "source": "DeepSeek GitHub",
-          "url": "https://github.com/deepseek-ai/dsh-superagent",
-          "summary": "On 31 October 2026 DeepSeek published MIT-licensed research code for dsh-superagent, a DeepSeek Harness bundle that watches one GitHub repository (and optionally Feishu) and can open work items or pull requests when authorized. DeepSeek labels it a research prototype, not an official product, and says the public code differs from its internal version.",
-          "sales_relevance": "A frontier lab shipping a team-wide coding agent increases demand for low-latency, tool-calling inference and for customers who want to self-host agent runtimes rather than hit DeepSeek’s API."
         }
       ]
     },
     {
       "id": "z-ai-zhipu",
       "news": [
+        {
+          "date": "2026-12-17",
+          "category": "partnership",
+          "title": "Docker Sandboxes ship GLM 5.3 and GLM 5.3 Flash as built-in models",
+          "source": "Docker blog",
+          "url": "https://www.docker.com/blog/docker-sandboxes-built-in-inference/",
+          "summary": "Docker’s 17 December 2026 built-in sandbox inference includes GLM 5.3 and GLM 5.3 Flash as first-party options for coding agents, billed per token with no separate Z.ai key required.",
+          "sales_relevance": "GLM traffic is moving into developer-sandbox products; Modular can talk to Z.ai and Docker-using customers about cheaper GLM serving than Docker’s prepaid tokens."
+        },
         {
           "date": "2026-12-02",
           "category": "product_launch",
@@ -69,6 +78,15 @@
       "id": "moonshot-ai",
       "news": [
         {
+          "date": "2026-12-17",
+          "category": "partnership",
+          "title": "Docker Sandboxes add built-in Kimi K3.1 Pro inference",
+          "source": "Docker blog",
+          "url": "https://www.docker.com/blog/docker-sandboxes-built-in-inference/",
+          "summary": "Docker’s 17 December 2026 sandbox inference launch lists Kimi K3.1 Pro as a built-in open-weight model with prepaid per-token billing and no Moonshot API key. The same post also added DeepSeek 4.1 Flash and GLM 5.3.",
+          "sales_relevance": "A second hosted channel for 2.8T K3.1 Pro (after GitHub Copilot/Fireworks) is more third-party serving volume Modular can compete for."
+        },
+        {
           "date": "2026-12-15",
           "category": "partnership",
           "title": "Kimi K3.1 Pro becomes generally available in GitHub Copilot, hosted on Fireworks",
@@ -85,15 +103,6 @@
           "url": "https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md",
           "summary": "Kimi Code CLI 2.10.0 (10 December 2026) adds experimental batch scheduling of Tower subagents, automatic hooks reload, and several Windows and session-resume fixes. It follows 2.9.0/2.9.1, which added Git worktrees, workspace switching, and organization-managed policy files.",
           "sales_relevance": "Enterprise Kimi Code users running multi-agent Tower sessions will need more concurrent, policy-constrained inference—an opening for Modular on private or on-prem serving."
-        },
-        {
-          "date": "2026-12-03",
-          "category": "product_launch",
-          "title": "Moonshot ships Kimi Code CLI 2.9.0 with organization-managed policy",
-          "source": "MoonshotAI GitHub",
-          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%402.9.0",
-          "summary": "Moonshot published Kimi Code CLI 2.9.0 on 3 December 2026, adding org-wide policy files for config, prompts, hooks, MCP, plugins, and model/tool restrictions, plus Git worktree support. Follow-on 2.9.1 on 7 December fixed third-party provider and MCP schema errors.",
-          "sales_relevance": "Enterprise Kimi Code rollouts now assume managed model and tool policy, which often pairs with private or on-prem inference rather than a public API."
         },
         {
           "date": "2026-11-04",
@@ -164,6 +173,15 @@
     {
       "id": "elevenlabs",
       "news": [
+        {
+          "date": "2026-12-16",
+          "category": "product_launch",
+          "title": "ElevenLabs adds Singapore data-residency endpoint (sg-residency)",
+          "source": "ElevenLabs GitHub (packages)",
+          "url": "https://github.com/elevenlabs/packages/releases/tag/%40elevenlabs/react%401.26.6",
+          "summary": "On 16 December 2026 @elevenlabs/react 1.26.6 and @elevenlabs/client 1.44.0 added a sg-residency server location for Singapore data residency. Previously the widget’s server-location attribute fell back to us if that value was set.",
+          "sales_relevance": "A new APAC residency region is a serving-footprint change; Modular can discuss regional inference for ElevenLabs enterprise deals that need data residency."
+        },
         {
           "date": "2026-12-16",
           "category": "partnership",
@@ -252,6 +270,15 @@
       "id": "cohere",
       "news": [
         {
+          "date": "2026-12-16",
+          "category": "product_launch",
+          "title": "Cohere releases Parse 5.1 document parser; Parse 5.0 deprecated 15 February 2027",
+          "source": "Cohere developer changelog",
+          "url": "https://github.com/cohere-ai/cohere-developer-experience/blob/main/fern/pages/changelog/2026-12-16-parse-v5-1.mdx",
+          "summary": "On 16 December 2026 Cohere shipped Parse 5.1, a 2.3B drop-in upgrade that it says scores 78.5 across 12 parsing benchmarks, covers 80 languages, and processes 8.7 pages/s on one NVIDIA H100. API price is $1.00 per 1,000 pages; Parse 5.0 keeps working until 15 February 2027 and is available on Model Vault, Azure Foundry, SageMaker, and private containers.",
+          "sales_relevance": "Parse 5.1 is a GPU-bound document model Cohere already sells as Model Vault and private containers—an on-prem/VPC serving conversation for Modular."
+        },
+        {
           "date": "2026-12-04",
           "category": "product_launch",
           "title": "Cohere releases cohere-transcribe-2.0 open-weight ASR",
@@ -268,15 +295,6 @@
           "url": "https://github.com/cohere-ai/cohere-developer-experience/blob/main/fern/pages/changelog/2026-11-04-embed-rerank-v5-openrouter.mdx",
           "summary": "Cohere made Embed 5 Pro/Fast and Rerank 5 Pro/Fast available on OpenRouter’s embeddings and rerank APIs. Embed 5 accepts text, images, and mixed PDF-page inputs, and Pro/Fast share one embedding space.",
           "sales_relevance": "More retrieval traffic on a third-party gateway still leaves dedicated, region-pinned, high-QPS embed/rerank serving as a Modular upsell for enterprises that will not stay on a shared proxy."
-        },
-        {
-          "date": "2026-11-03",
-          "category": "product_launch",
-          "title": "Cohere Model Vault adds third-party open models in US/EU/Canada",
-          "source": "Cohere developer docs",
-          "url": "https://github.com/cohere-ai/cohere-developer-experience/blob/main/fern/pages/model-vault/standard/overview.mdx",
-          "summary": "Cohere documented Standard Vault as dedicated-GPU hosting for Cohere models plus third-party open models such as DeepSeek, GLM, MiMo, Gemma, Nemotron, GPT-OSS, Phi, and Qwen, with zero data retention by default and region choice of the United States, EU, or Canada.",
-          "sales_relevance": "Cohere is now a competing managed inference vendor for the same open-weight catalog Modular sells into—use Vault gaps (encrypted regions, custom kernels, cost) as the wedge."
         },
         {
           "date": "2026-10-29",
@@ -434,6 +452,24 @@
       "id": "perplexity",
       "news": [
         {
+          "date": "2026-12-16",
+          "category": "product_launch",
+          "title": "Perplexity publishes Hydra 1 Flash research model and hydra harness",
+          "source": "GitHub perplexityai/hydra",
+          "url": "https://github.com/perplexityai/hydra",
+          "summary": "On 16 December 2026 Perplexity open-sourced Hydra, an Apache-2.0 Rust harness for multi-peer research agents, with Hydra 1 Flash weights on Hugging Face (perplexity-ai/hydra-1-flash) and a technical report. The CLI runs hydra-1-flash with optional Docker sandboxing and shell tools.",
+          "sales_relevance": "An open research MoE plus a local harness is a self-host serving target if customers want Hydra off Perplexity’s API."
+        },
+        {
+          "date": "2026-12-16",
+          "category": "product_launch",
+          "title": "Perplexity CLI runs Computer sessions from a terminal, scripts, or CI",
+          "source": "GitHub perplexityai/perplexity",
+          "url": "https://github.com/perplexityai/perplexity",
+          "summary": "Perplexity published the official Perplexity CLI docs and issue tracker on 16 December 2026. The `perplexity` CLI starts Computer sessions from a TUI or `computer exec`; tools can run on the local machine, another connected device, or Perplexity Cloud. It requires Pro, Max, or Enterprise.",
+          "sales_relevance": "Computer-in-the-terminal plus device daemons is more always-on agent compute, mostly on Perplexity’s cloud, which raises the inference bill Modular can compete to host."
+        },
+        {
           "date": "2026-12-09",
           "category": "product_launch",
           "title": "Perplexity adds multiplayer mode to Teammates so humans and agents share a Project",
@@ -450,24 +486,6 @@
           "url": "https://github.com/roomedia/ax-trend/issues/4152",
           "summary": "On 25 November 2026 Perplexity launched Time Machine: pass snapshot_as_of on Search and Context APIs to query a crawl snapshot up to 365 days back, with no extra endpoint or surcharge.",
           "sales_relevance": "Time-stamped retrieval is extra Context API volume; Modular’s relevance is still Sonar/open-model serving behind Perplexity, not the crawl store."
-        },
-        {
-          "date": "2026-11-18",
-          "category": "product_launch",
-          "title": "Perplexity Context API lands in official SDKs",
-          "source": "perplexityai/perplexity-py",
-          "url": "https://github.com/perplexityai/perplexity-py",
-          "summary": "In mid-November 2026 Perplexity’s official Python SDK gained Context API helpers, making page-snapshot retrieval a first-class client call.",
-          "sales_relevance": "SDK distribution of Context API is a leading indicator of production agent traffic that still needs cheap LLM serving on the answer side."
-        },
-        {
-          "date": "2026-11-05",
-          "category": "product_launch",
-          "title": "Perplexity launches Teammates, persistent work agents for Max",
-          "source": "Dataconomy / MLQ",
-          "url": "https://github.com/diclogic/ai-daily-digest/issues/205",
-          "summary": "On 5 November 2026 Perplexity launched Teammates: always-on work agents with memory, automations, and Slack follow-ups, initially for $200/month Max subscribers on web only. CEO Aravind Srinivas said he expects organizations to run many Teammates per person.",
-          "sales_relevance": "Persistent agents are a step-change in tokens per seat; Modular should treat Teammates (now multiplayer) as the Perplexity capacity story."
         }
       ]
     },
@@ -537,13 +555,13 @@
       "id": "mercor",
       "news": [
         {
-          "date": "2026-11-30",
+          "date": "2026-12-07",
           "category": "product_launch",
-          "title": "Mercor releases CoworkerBench to evaluate AI agents as coworkers",
-          "source": "GitHub (Mercor-Intelligence)",
-          "url": "https://github.com/Mercor-Intelligence/coworker-bench",
-          "summary": "Mercor open-sourced CoworkerBench (repo created 28 November; last push 30 November 2026), a Harbor-native benchmark of simulated workday tasks across occupations with LLM coworkers. The official release reports a public leaderboard and Hugging Face/Harbor Hub dataset.",
-          "sales_relevance": "New long-horizon agent evals create repeat GPU/inference demand for frontier-model scoring, coworker simulation, and judge loops."
+          "title": "Mercor releases CoworkerBench v1.0.0 with public leaderboard and Harbor images",
+          "source": "GitHub Mercor-Intelligence/coworker-bench",
+          "url": "https://github.com/Mercor-Intelligence/coworker-bench/releases/tag/v1.0.0",
+          "summary": "CoworkerBench v1.0.0 (7 December 2026) publishes 100 one-workday tasks in a simulated organization, a paper (arXiv 2611.36650), a public leaderboard, Hugging Face dataset, and Harbor Hub images. It supersedes the late-November research drop of the same benchmark.",
+          "sales_relevance": "Agent-as-coworker evals are a new workload class; Modular can offer the GPU/CPU serving Mercor and its customers need to run those tasks at scale."
         }
       ]
     },
@@ -607,6 +625,15 @@
     {
       "id": "descript",
       "news": [
+        {
+          "date": "2026-12-17",
+          "category": "product_launch",
+          "title": "Descript MCP OpenAI plugin moves to auth.descript.com with CIMD OAuth",
+          "source": "GitHub descriptinc/descript-mcp",
+          "url": "https://github.com/descriptinc/descript-mcp/commit/7b9895bacacfba79a409e76859e62b4400b30bea",
+          "summary": "On 17 December 2026 Descript updated its official MCP plugin so the ChatGPT/OpenAI connector uses OAuth on auth.descript.com (CIMD) instead of legacy api.descript.com dynamic client registration, requesting mcp:call_tool and mcp:full_access by default.",
+          "sales_relevance": "Easier ChatGPT access to Descript’s editing agents can increase media-AI inference volume Modular can host."
+        },
         {
           "date": "2026-11-17",
           "category": "product_launch",
