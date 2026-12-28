@@ -1,4 +1,1346 @@
 {
-  "generated_at": "2026-12-21T21:04:18.112Z",
-  "companies": []
+  "generated_at": "2026-12-28T13:08:48Z",
+  "companies": [
+    {
+      "id": "deepseek",
+      "news": [
+        {
+          "date": "2026-12-17",
+          "category": "partnership",
+          "title": "Docker Sandboxes add built-in inference for DeepSeek 4.1 Flash",
+          "source": "Docker blog",
+          "url": "https://www.docker.com/blog/docker-sandboxes-built-in-inference/",
+          "summary": "On 17 December 2026 Docker launched built-in sandbox inference with no external API keys, listing DeepSeek 4.1 Flash alongside GLM 5.3 and Kimi K3.1 Pro, plus a $20/month sbx+ plan that includes $30 of inference credit.",
+          "sales_relevance": "Docker is now a distribution and serving layer for DeepSeek Flash, which is both a competitive inference host and a sign of rising Flash-1214 serving demand Modular can attach to."
+        },
+        {
+          "date": "2026-12-16",
+          "category": "product_launch",
+          "title": "DeepSeek Harness v0.3.0-rc enables Computer Use by default",
+          "source": "DeepSeek GitHub (deepseek-harness)",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.3",
+          "summary": "DeepSeek Harness v0.3.0-rc.3 (16 December 2026) turns the Computer Use plugin on by default and adds a virtual-pointer preview of agent clicks; rc.2 on 14 December first exposed the toggle, and rc.1 added PR review, official MCP connectors, and web remote pairing. All 0.3.0 builds remain release candidates.",
+          "sales_relevance": "Default Computer Use in DeepSeek’s own agent harness raises interactive, low-latency inference demand that Modular can contrast with first-party DeepInfer and hosted API serving."
+        },
+        {
+          "date": "2026-12-14",
+          "category": "product_launch",
+          "title": "DeepSeek ships V4.1-Flash-1214 with Computer Use and first Ascend training disclosure",
+          "source": "Cloudflare Workers AI changelog / DeepSeek",
+          "url": "https://github.com/cloudflare/cloudflare-docs/blob/production/src/content/changelog/workers-ai/2026-12-14-deepseek-v4.1-flash-1214-workers-ai.mdx",
+          "summary": "On 14 December 2026 DeepSeek replaced the October 1017 Flash checkpoint with V4.1-Flash-1214 on web, app, and API, keeping the deepseek-flash name and prices. The 552B multimodal MoE adds parallel tool calling and Computer Use, and DeepSeek said the run used NVIDIA GPUs plus Huawei Ascend 950DT; MIT weights landed on Hugging Face the same day.",
+          "sales_relevance": "A new Flash checkpoint with Computer Use and mixed NVIDIA/Ascend training is a serving-portability event Modular can attach to, especially for customers already on DeepSeek’s NVIDIA-to-Ascend migration."
+        },
+        {
+          "date": "2026-11-28",
+          "category": "product_launch",
+          "title": "DeepSeek publishes a DeepInfer performance update for V4.1-Flash on NVIDIA SM100 and Ascend 950DT",
+          "source": "DeepSeek GitHub (DeepInfer)",
+          "url": "https://github.com/deepseek-ai/DeepInfer",
+          "summary": "DeepSeek’s DeepInfer README dated 28 November 2026 reports fused attention and related kernels for Huawei Ascend 950DT NPUs plus decode-speed work on NVIDIA SM100 GPUs, with refreshed prefill/decode benchmarks. The open-source engine still targets DeepSeek-V4.1-Flash-1017 for offline serving.",
+          "sales_relevance": "Customers serving V4.1-Flash on NVIDIA Blackwell or Ascend already have a first-party engine to compare against Modular on latency, batching, and PD-disaggregation."
+        }
+      ]
+    },
+    {
+      "id": "z-ai-zhipu",
+      "news": [
+        {
+          "date": "2026-12-23",
+          "category": "product_launch",
+          "title": "Z.ai publishes GLM-5.4 open weights on Hugging Face",
+          "source": "Hugging Face / models.dev",
+          "url": "https://huggingface.co/zai-org/GLM-5.4",
+          "summary": "On 23 December 2026 Z.ai posted GLM-5.4 MXFP8 (~780 GB) and BF16 (~1.51 TB) checkpoints on Hugging Face under the GLM-5.4 License, which requires a Z.ai security review for commercial MaaS operators above $1B revenue. vLLM published day-0 serving notes the same day for the 754B MoE (about 32B active, 1M context) on GB300.",
+          "sales_relevance": "Open weights plus day-0 vLLM recipes turn GLM-5.4 into a self-hosted serving opportunity Modular can pitch against first-party Z.ai API and vLLM/SGLang stacks."
+        },
+        {
+          "date": "2026-12-17",
+          "category": "partnership",
+          "title": "Docker Sandboxes ship GLM 5.3 and GLM 5.3 Flash as built-in models",
+          "source": "Docker blog",
+          "url": "https://www.docker.com/blog/docker-sandboxes-built-in-inference/",
+          "summary": "Docker’s 17 December 2026 built-in sandbox inference includes GLM 5.3 and GLM 5.3 Flash as first-party options for coding agents, billed per token with no separate Z.ai key required.",
+          "sales_relevance": "GLM traffic is moving into developer-sandbox products; Modular can talk to Z.ai and Docker-using customers about cheaper GLM serving than Docker’s prepaid tokens."
+        },
+        {
+          "date": "2026-12-02",
+          "category": "product_launch",
+          "title": "Z.ai opens GLM-5.4 on the pay-as-you-go Model API",
+          "source": "Z.ai / BigModel docs (via models.dev)",
+          "url": "https://github.com/anomalyco/models.dev/pull/15262",
+          "summary": "Z.ai opened GLM-5.4 on the standard Model API (Chat Completions, Responses, and Anthropic Messages) on 2 December 2026 after Coding Plan-only access at launch. Catalog updates list the same prices as GLM-5.3, a 1M context window, and thinking that cannot be turned off; open weights were still unpublished.",
+          "sales_relevance": "PAYG traffic on a long-context flagship is a new high-volume serving target for Modular, not just Coding Plan subscribers."
+        },
+        {
+          "date": "2026-11-23",
+          "category": "product_launch",
+          "title": "Z.ai launches GLM-5.4 on GLM Coding Plan endpoints",
+          "source": "Z.ai docs / live API probes",
+          "url": "https://z.ai/blog/glm-5.4",
+          "summary": "On 23 November 2026 Z.ai (Zhipu) put GLM-5.4 live on GLM Coding Plan endpoints with a 1M-token context, thinking modes, and multimodal input. Independent live-API probes the same day listed glm-5.4 on both general and Coding Plan hosts; pay-as-you-go availability and open weights were still rolling out.",
+          "sales_relevance": "A new 1M-context coding flagship on a public HK-listed lab is an immediate inference-capacity event, especially if Z.ai later opens weights or the general API and customers look for self-hosted serving."
+        }
+      ]
+    },
+    {
+      "id": "moonshot-ai",
+      "news": [
+        {
+          "date": "2026-12-23",
+          "category": "product_launch",
+          "title": "Moonshot ships Kimi Code CLI 2.11.0 with mid-turn ACP steering",
+          "source": "Moonshot GitHub (kimi-code)",
+          "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.11.0",
+          "summary": "Kimi Code CLI 2.11.0 (23 December 2026) adds mid-turn follow-up messages in kimi acp, experimental tool-approval review by a second model, stdin/file prompts for kimi -p, and plugin installs from Git URLs. A 2.11.1 prompt-optimization patch followed on 27 December.",
+          "sales_relevance": "A more agentic CLI with extra review-model calls increases Kimi serving volume; Modular can attach to Moonshot’s Fireworks-hosted Copilot path and self-hosted K3.1 Pro."
+        },
+        {
+          "date": "2026-12-17",
+          "category": "partnership",
+          "title": "Docker Sandboxes add built-in Kimi K3.1 Pro inference",
+          "source": "Docker blog",
+          "url": "https://www.docker.com/blog/docker-sandboxes-built-in-inference/",
+          "summary": "Docker’s 17 December 2026 sandbox inference launch lists Kimi K3.1 Pro as a built-in open-weight model with prepaid per-token billing and no Moonshot API key. The same post also added DeepSeek 4.1 Flash and GLM 5.3.",
+          "sales_relevance": "A second hosted channel for 2.8T K3.1 Pro (after GitHub Copilot/Fireworks) is more third-party serving volume Modular can compete for."
+        },
+        {
+          "date": "2026-12-15",
+          "category": "partnership",
+          "title": "Kimi K3.1 Pro becomes generally available in GitHub Copilot, hosted on Fireworks",
+          "source": "GitHub Changelog",
+          "url": "https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+          "summary": "On 15 December 2026 GitHub made Moonshot’s open-weight Kimi K3.1 Pro generally available across Copilot Pro through Enterprise surfaces, metering GitHub AI Credits at Moonshot list rates. GitHub hosts the model on Fireworks AI; Copilot Business and Enterprise keep it off by default until an admin enables it.",
+          "sales_relevance": "Copilot distribution on Fireworks increases third-party serving volume for a 2.8T open-weight model Modular already competes to host for Moonshot and its inference partners."
+        },
+        {
+          "date": "2026-12-10",
+          "category": "product_launch",
+          "title": "Moonshot ships Kimi Code CLI 2.10.0 with Tower subagent batch scheduling",
+          "source": "MoonshotAI GitHub",
+          "url": "https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md",
+          "summary": "Kimi Code CLI 2.10.0 (10 December 2026) adds experimental batch scheduling of Tower subagents, automatic hooks reload, and several Windows and session-resume fixes. It follows 2.9.0/2.9.1, which added Git worktrees, workspace switching, and organization-managed policy files.",
+          "sales_relevance": "Enterprise Kimi Code users running multi-agent Tower sessions will need more concurrent, policy-constrained inference—an opening for Modular on private or on-prem serving."
+        }
+      ]
+    },
+    {
+      "id": "black-forest-labs",
+      "news": [
+        {
+          "date": "2026-12-09",
+          "category": "product_launch",
+          "title": "Black Forest Labs makes FLUX 3.1 Video generally available on the BFL API",
+          "source": "BFL docs (via models.dev)",
+          "url": "https://github.com/anomalyco/models.dev/blob/dev/models/black-forest-labs/flux-3.1-video.toml",
+          "summary": "On 9 December 2026 Black Forest Labs opened FLUX 3.1 Video for Omni Reference generation, editing, start-frame animation, and text-to-video with synchronized audio. Catalog notes list 5–20s MP4 at 24 fps, quality and fast modes, and up to 4K across eight aspect ratios; a launch promo was advertised through late December.",
+          "sales_relevance": "A new hosted video SKU on BFL’s API is another high-throughput image/video serving workload Together and other partners already run, which Modular can bid to take in-house."
+        },
+        {
+          "date": "2026-12-03",
+          "category": "product_launch",
+          "title": "Black Forest Labs makes FLUX 3.1 Image generally available on the BFL API",
+          "source": "BFL / Vercel AI SDK",
+          "url": "https://github.com/vercel/ai/pull/25807",
+          "summary": "Black Forest Labs released hosted FLUX 3.1 Image on 3 December 2026 with Fast and Quality modes, 1–16 MP outputs, masks, bounding boxes, and multi-reference editing. ComfyUI added a partner node the same day; no public weights were published.",
+          "sales_relevance": "A new hosted image SKU with Fast/Quality pricing is incremental BFL API volume; Modular’s pitch is self-hosted FLUX 3 Klein and partner serving, not the closed 3.1 endpoint."
+        },
+        {
+          "date": "2026-12-02",
+          "category": "partnership",
+          "title": "Black Forest Labs and Graswald AI launch TEXTUR 1 fashion imagery on FLUX 3 Image",
+          "source": "Weekly AI Model Digest (BFL/Graswald announcement)",
+          "url": "https://gist.github.com/igorrivin/669719d86647d2a85434797047d9446c/a0053f889991bbfbbe782b954a6f26db63ac2d59",
+          "summary": "On 2 December 2026 BFL and Graswald AI announced TEXTUR 1, a hosted fashion-imagery system powered by FLUX 3 Image and Graswald’s production workflow. Partner-reported blind tests claimed preference over several competing image models; weights and pricing were not published.",
+          "sales_relevance": "A vertical production partner on FLUX 3 Image is a serving-capacity signal for BFL and Graswald; Modular can ask whether TEXTUR traffic stays on BFL’s API or needs dedicated inference."
+        }
+      ]
+    },
+    {
+      "id": "poolside",
+      "news": [
+        {
+          "date": "2026-10-31",
+          "category": "other",
+          "title": "Poolside shuts down hosted Platform inference and points users to Hugging Face weights",
+          "source": "Poolside Platform (via OmniRoute)",
+          "url": "https://github.com/cheaper-inference/OmniRoute/pull/17331",
+          "summary": "Poolside’s platform.poolside.ai banner stated that hosted inference would end on 31 October 2026 and that Laguna weights remain on Hugging Face. Independent catalog checks in early November confirmed OpenRouter and Kilo delisting the Laguna S 2.1 / XS 2.1 free endpoints.",
+          "sales_relevance": "Ending the public endpoint pushes Laguna models onto self-hosted or third-party inference—the core Modular sale to enterprises that already wanted VPC or air-gapped Poolside."
+        }
+      ]
+    },
+    {
+      "id": "elevenlabs",
+      "news": [
+        {
+          "date": "2026-12-23",
+          "category": "product_launch",
+          "title": "ElevenLabs adds Canada and Australia data-residency endpoints",
+          "source": "ElevenLabs GitHub (packages)",
+          "url": "https://github.com/elevenlabs/packages/releases/tag/%40elevenlabs/client%401.45.0",
+          "summary": "On 23 December 2026 @elevenlabs/client 1.45.0 and related React/widget packages added ca-residency and au-residency server locations. Previously those values fell back to the US endpoint.",
+          "sales_relevance": "New regional residency endpoints imply more geographically pinned STT/TTS inference; Modular can talk residency and latency for enterprise voice workloads."
+        },
+        {
+          "date": "2026-12-16",
+          "category": "product_launch",
+          "title": "ElevenLabs adds Singapore data-residency endpoint (sg-residency)",
+          "source": "ElevenLabs GitHub (packages)",
+          "url": "https://github.com/elevenlabs/packages/releases/tag/%40elevenlabs/react%401.26.6",
+          "summary": "On 16 December 2026 @elevenlabs/react 1.26.6 and @elevenlabs/client 1.44.0 added a sg-residency server location for Singapore data residency. Previously the widget’s server-location attribute fell back to us if that value was set.",
+          "sales_relevance": "A new APAC residency region is a serving-footprint change; Modular can discuss regional inference for ElevenLabs enterprise deals that need data residency."
+        },
+        {
+          "date": "2026-12-16",
+          "category": "partnership",
+          "title": "Pipecat defaults realtime ElevenLabs STT to Scribe v3 Live",
+          "source": "Pipecat GitHub",
+          "url": "https://github.com/pipecat-ai/pipecat/pull/7479",
+          "summary": "On 16 December 2026 Pipecat merged a change that defaults ElevenLabsRealtimeSTTService to scribe_v3_live instead of scribe_v2_realtime. Maintainers measured first partials dropping from about 2.0s to 0.36s on a live English clip and noted v3 Live is the only SKU that accepts turn_prediction commits.",
+          "sales_relevance": "Voice-agent stacks standardizing on Scribe v3 Live increase concurrent STT inference; Modular can talk to ElevenLabs and Pipecat customers about cheaper, lower-latency speech serving."
+        },
+        {
+          "date": "2026-11-10",
+          "category": "product_launch",
+          "title": "ElevenLabs launches Scribe v3 and Scribe v3 Live speech-to-text",
+          "source": "ElevenLabs",
+          "url": "https://elevenlabs.io/blog/scribe-v3",
+          "summary": "On 10 November 2026 ElevenLabs released scribe_v3 (batch) and scribe_v3_live (realtime), claiming about 27% fewer word errors versus Scribe v2 on FLEURS and adding realtime diarization and turn-prediction commits. Third-party SDKs treated v3 as the new default STT stack at similar per-hour prices.",
+          "sales_relevance": "Realtime STT with diarization and turn prediction is a latency-sensitive inference workload alongside TTS/agents; Modular can sell joint serving for voice-agent clusters rather than TTS-only."
+        }
+      ]
+    },
+    {
+      "id": "humain",
+      "news": [
+        {
+          "date": "2026-11-10",
+          "category": "funding",
+          "title": "Infra and HUMAIN sign up to $665M in GPU and power-infrastructure facilities",
+          "source": "Bank Audi MENA Weekly Monitor",
+          "url": "https://pwstg02.blob.core.windows.net/pwfiles/Library/Files/c0fd3d8d-bda1-419c-bbd0-9a74abdea7d1.pdf",
+          "summary": "In the week of 8–14 November 2026 Saudi Arabia’s National Infrastructure Fund and HUMAIN announced two facilities totaling up to $665 million: up to $293 million for GPUs (~25 MW IT load) and up to $373 million for substations and grid connections sized toward 1 GW of future IT capacity.",
+          "sales_relevance": "New GPU megawatts in Saudi data centers are a greenfield inference-software opportunity as HUMAIN stands up training and serving for regional and global customers."
+        },
+        {
+          "date": "2026-11-01",
+          "category": "acquisition",
+          "title": "Aramco closes a 49% stake in HUMAIN for about $2.6B plus AI assets",
+          "source": "Aramco / Arabian Business",
+          "url": "https://github.com/diclogic/ai-daily-digest/issues/201",
+          "summary": "On 1 November 2026 PIF and Saudi Aramco said Aramco had closed a 49% holding in HUMAIN through a wholly owned subsidiary, with PIF retaining 51%. Aramco will contribute about SAR 9.9 billion (~$2.6B) in cash during 2026 plus AI and digital assets, and plans to run industrial AI on HUMAIN infrastructure.",
+          "sales_relevance": "Oil-major capital plus a multi-GW data-center plan makes HUMAIN a hyperscale inference buyer, not a model-lab API account."
+        }
+      ]
+    },
+    {
+      "id": "mistral-ai",
+      "news": [
+        {
+          "date": "2026-12-23",
+          "category": "product_launch",
+          "title": "Mistral Vibe 3.2.9 adds device-code sign-in and keeps headless processes",
+          "source": "Mistral GitHub (mistral-vibe)",
+          "url": "https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.9",
+          "summary": "Vibe 3.2.9 (23 December 2026) adds device-code sign-in from vibe --setup, keeps Unix background services after a successful headless run by default, and tightens git/diff allowlists so commands that can read .env now prompt. GIF placeholders stop later Mistral-model turns from failing.",
+          "sales_relevance": "Headless Vibe plus Mistral 5 Nano/Flash previews is more local and API agent traffic Modular can serve or displace."
+        },
+        {
+          "date": "2026-12-18",
+          "category": "product_launch",
+          "title": "Mistral announces Mistral 5 Nano and Flash preview models with NVIDIA",
+          "source": "Mistral docs (via catalog issue)",
+          "url": "https://github.com/fmadore/Kalamu/issues/516",
+          "summary": "On 18 December 2026 independent catalog maintainers documented Mistral 5 Nano (95B/6.7B MoE) and Mistral 5 Flash (422B/24B MoE) as preview API models co-developed with NVIDIA through the Nemotron Coalition, citing mistral.ai/news/mistral-5. Both are multimodal with a 1M-token context and are priced below or at Mistral Small 4 while replacing it.",
+          "sales_relevance": "A new NVIDIA-linked MoE family with 1M context is a flagship serving target; Modular can position MAX against Mistral’s own API and NVIDIA NIM for Nano/Flash traffic."
+        },
+        {
+          "date": "2026-12-11",
+          "category": "product_launch",
+          "title": "Mistral Vibe 3.2.3 adds native web search, OIDC, and conversation search",
+          "source": "GitHub (mistralai/mistral-vibe)",
+          "url": "https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.3",
+          "summary": "Mistral Vibe 3.2.3, published 11 December 2026, adds a native web_search tool on the Mistral Conversations API, a hardened local web_fetch tool, EU/US OIDC sign-in, session IDs, and in-CLI conversation search. It follows 3.2.0/3.2.1 earlier in December.",
+          "sales_relevance": "Vibe’s agent CLI is a high-tool-call, web-connected workload; Modular can pitch lower-latency Mistral serving for desktop, CLI, and on-prem Vibe sessions."
+        },
+        {
+          "date": "2026-11-30",
+          "category": "product_launch",
+          "title": "Mistral releases Clipstral (Mistral Multimodal Embed)",
+          "source": "Mistral GitHub",
+          "url": "https://github.com/mistralai/mistral-multimodal-embed",
+          "summary": "On 30 November 2026 Mistral open-sourced Mistral Multimodal Embed (Clipstral), a 1.24B dual encoder that maps images, short video clips, and multilingual text into a shared 1,024-d space under Apache 2.0. Weights are on Hugging Face as mistralai/Mistral-Multimodal-Embed-1B.",
+          "sales_relevance": "A compact multimodal embedder is a high-QPS, GPU-efficient serving job Modular can run beside Mistral’s LLMs for RAG and media search."
+        }
+      ]
+    },
+    {
+      "id": "cohere",
+      "news": [
+        {
+          "date": "2026-12-16",
+          "category": "product_launch",
+          "title": "Cohere releases Parse 5.1 document parser; Parse 5.0 deprecated 15 February 2027",
+          "source": "Cohere developer changelog",
+          "url": "https://github.com/cohere-ai/cohere-developer-experience/blob/main/fern/pages/changelog/2026-12-16-parse-v5-1.mdx",
+          "summary": "On 16 December 2026 Cohere shipped Parse 5.1, a 2.3B drop-in upgrade that it says scores 78.5 across 12 parsing benchmarks, covers 80 languages, and processes 8.7 pages/s on one NVIDIA H100. API price is $1.00 per 1,000 pages; Parse 5.0 keeps working until 15 February 2027 and is available on Model Vault, Azure Foundry, SageMaker, and private containers.",
+          "sales_relevance": "Parse 5.1 is a GPU-bound document model Cohere already sells as Model Vault and private containers—an on-prem/VPC serving conversation for Modular."
+        },
+        {
+          "date": "2026-12-04",
+          "category": "product_launch",
+          "title": "Cohere releases cohere-transcribe-2.0 open-weight ASR",
+          "source": "Cohere (The Deploy Log)",
+          "url": "https://github.com/dotcomjack/the-deploy-log/blob/main/companies/cohere.md",
+          "summary": "On 4 December 2026 Cohere published cohere-transcribe-2.0, a 2B-parameter Apache-2.0 ASR model covering 14 languages with word-level timestamps, plus a 450M nano sibling. The release is catalogued as Cohere’s first December 2026 model drop after November’s Embed/Rerank 5 OpenRouter listing.",
+          "sales_relevance": "Open-weight multilingual ASR is a new Cohere serving SKU that enterprises may self-host; Modular can offer production transcribe-2.0 inference alongside Embed 5 and Command."
+        },
+        {
+          "date": "2026-11-04",
+          "category": "partnership",
+          "title": "Embed 5 and Rerank 5 Pro/Fast go live on OpenRouter",
+          "source": "Cohere developer changelog",
+          "url": "https://github.com/cohere-ai/cohere-developer-experience/blob/main/fern/pages/changelog/2026-11-04-embed-rerank-v5-openrouter.mdx",
+          "summary": "Cohere made Embed 5 Pro/Fast and Rerank 5 Pro/Fast available on OpenRouter’s embeddings and rerank APIs. Embed 5 accepts text, images, and mixed PDF-page inputs, and Pro/Fast share one embedding space.",
+          "sales_relevance": "More retrieval traffic on a third-party gateway still leaves dedicated, region-pinned, high-QPS embed/rerank serving as a Modular upsell for enterprises that will not stay on a shared proxy."
+        },
+        {
+          "date": "2026-10-29",
+          "category": "funding",
+          "title": "Canada commits up to C$1.6B equity in Cohere Series E",
+          "source": "Bloomberg / BetaKit",
+          "url": "https://github.com/diclogic/ai-daily-digest/issues/198",
+          "summary": "On 29 October 2026 Prime Minister Mark Carney announced the Government of Canada would invest up to C$1.6 billion in Cohere through the Canada Development Investment Corporation as part of a Series E initial close, with a requirement that Cohere keep its headquarters in Canada. Round size and valuation figures still differ across outlets because the round was described as open.",
+          "sales_relevance": "Sovereign equity plus a Canadian HQ/compute commitment usually means more private inference capacity in Canada and Europe, so budget is shifting to serving, not just training."
+        }
+      ]
+    },
+    {
+      "id": "naver",
+      "news": [
+        {
+          "date": "2026-12-07",
+          "category": "product_launch",
+          "title": "NAVER AI Lab publishes Seoul Drive Model, a programmable driving world model",
+          "source": "NAVER AI Lab GitHub",
+          "url": "https://github.com/naver-ai/seoul-drive-model",
+          "summary": "On 7 December 2026 NAVER AI Lab published the Seoul Drive Model paper and project page: an agentic driving world model grounded in Seoul streets and traffic. Code and checkpoints are marked coming soon.",
+          "sales_relevance": "A second NAVER world-model paper in a week is a video-generation serving roadmap; Modular can engage NAVER Cloud on inference for SWM2/SDM when weights ship."
+        },
+        {
+          "date": "2026-12-03",
+          "category": "product_launch",
+          "title": "NAVER AI Lab publishes Seoul World Model 2",
+          "source": "GitHub (naver-ai/seoul-world-model-2)",
+          "url": "https://github.com/naver-ai/seoul-world-model-2",
+          "summary": "NAVER AI Lab posted Seoul World Model 2 on 3 December 2026: an agentic simulator that turns a natural-language question into city-scale video from street to aerial views. The paper is on arXiv (2612.05086); code and models are still forthcoming.",
+          "sales_relevance": "World-model video generation is a heavy inference workload on NAVER’s AI-factory GPUs; Modular can position MAX for when SWM2 weights are released."
+        }
+      ]
+    },
+    {
+      "id": "sarvam-ai",
+      "news": [
+        {
+          "date": "2026-12-21",
+          "category": "partnership",
+          "title": "oh-my-pi adds Sarvam Token Factory as a built-in provider",
+          "source": "oh-my-pi GitHub",
+          "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.7",
+          "summary": "oh-my-pi v19.8.7 (21 December 2026) added Sarvam Token Factory as a built-in catalog provider with Sarvam 105B and seven serverless open-weight chat models, sign-in via /login sarvam or SARVAM_API_KEY.",
+          "sales_relevance": "A third-party coding CLI routing to Token Factory is more Sarvam-hosted open-weight traffic Modular can compete to serve."
+        },
+        {
+          "date": "2026-12-13",
+          "category": "product_launch",
+          "title": "Sarvam Token Factory adds Qwen 3.8 27B, Clef, EmbeddingGemma 2, and DeepSeek V4.1 Flash 1214",
+          "source": "models.dev (Sarvam engineer PR)",
+          "url": "https://github.com/anomalyco/models.dev/pull/16396",
+          "summary": "A 13–16 December 2026 models.dev PR from a Sarvam engineer added four serverless Token Factory models now on every API key: Qwen 3.8 27B, Cloudflare Clef (decision), EmbeddingGemma 2, and DeepSeek V4.1 Flash 1214, plus a stateless Responses API. Live probes on api.sarvam.ai/v2 confirmed standard access and INR list prices converted at Sarvam’s published 94 INR/USD rate.",
+          "sales_relevance": "Sarvam is serving third-party frontier checkpoints (including DeepSeek Flash-1214) on its own stack—an opening to replace or augment Token Factory inference with Modular."
+        },
+        {
+          "date": "2026-11-23",
+          "category": "product_launch",
+          "title": "Sarvam Token Factory /v2 serves GLM 5.3, Gemma 4, DeepSeek V4.1 Flash, and Prism",
+          "source": "models.dev (Sarvam engineer commit)",
+          "url": "https://github.com/sst/models.dev/commit/5ac63b800ba60984514632ae15bc1b52349e0fd6",
+          "summary": "A Sarvam engineer documented Token Factory’s default base URL as https://api.sarvam.ai/v2, listing hosted GLM 5.3, Gemma 4, DeepSeek V4.1 Flash, sarvam-105b, and Prism on /v2/systemone. Live checks reported those chat IDs serving; sarvam-30b is deprecated.",
+          "sales_relevance": "Sarvam is already an Indian inference host for third-party open models; Modular can sell faster/cheaper serving under that Token Factory layer or for customers who want the same models off Sarvam’s fleet."
+        },
+        {
+          "date": "2026-11-03",
+          "category": "product_launch",
+          "title": "Sarvam Prism: Apache-2.0 calibrated decision model on Sarvam 105B",
+          "source": "Sarvam",
+          "url": "https://github.com/sarvamai/skills/blob/main/prism/SKILL.md",
+          "summary": "Sarvam released Prism, a System-1 decision model (LoRA on Sarvam 105B) that returns calibrated yes/no, choice, and score probabilities in one forward pass via POST /v2/systemone, with Apache-2.0 weights. Sarvam reports 44 ms median on one NVIDIA B200 and a 120 GB minimum for single-GPU FP8.",
+          "sales_relevance": "A 105B-class, sub-50 ms, single-GPU decision model is a high-QPS serving SKU; customers who self-host Prism will need tuned FP8 kernels rather than a chat stack."
+        }
+      ]
+    },
+    {
+      "id": "g42-core42",
+      "news": []
+    },
+    {
+      "id": "upstage",
+      "news": [
+        {
+          "date": "2026-12-22",
+          "category": "product_launch",
+          "title": "Upstage Solar Works v0.22.0 remembers per-folder approvals and image thumbnails",
+          "source": "Upstage GitHub (solar-work-release)",
+          "url": "https://github.com/UpstageAI/solar-work-release/releases/tag/v0.22.0",
+          "summary": "Solar Works v0.22.0 (22 December 2026) remembers approved actions and external commands per folder, adds attachment image thumbnails, and fixes CLI conversations that previously looped on the same task list. Unspecified CLI models now start on the server default.",
+          "sales_relevance": "Desktop agent usage that defaults to Solar models is incremental Solar serving demand Modular can attach to for Korean-enterprise inference."
+        },
+        {
+          "date": "2026-12-21",
+          "category": "product_launch",
+          "title": "Upstage Solar Works v0.21.0 adds a year-in-review with Solar and model-row navigation",
+          "source": "GitHub (UpstageAI/solar-work-release)",
+          "url": "https://github.com/UpstageAI/solar-work-release/releases/tag/v0.21.0",
+          "summary": "Solar Works v0.21.0 (21 December 2026) adds a ‘year with Solar’ recap of December–January 10 conversations and lets users click a model row to keep current settings while stepping models with browser history. It follows v0.20.0 (18 December) with a floating mini-assistant and HTML screen-share in meetings.",
+          "sales_relevance": "Weekly Solar Works shipping keeps Upstage’s agent desktop on Solar models; Modular can talk to Upstage about cheaper, faster Solar Mini/Pro serving as the agent surface expands."
+        },
+        {
+          "date": "2026-12-14",
+          "category": "product_launch",
+          "title": "Upstage Solar Works v0.18.1 adds citation links and team sharing of desktop skills",
+          "source": "GitHub (UpstageAI/solar-work-release)",
+          "url": "https://github.com/UpstageAI/solar-work-release/releases/tag/v0.18.1",
+          "summary": "Solar Works v0.18.1, published 14 December 2026, shows source links next to web-search claims and lets desktop-created skills be shared into a team organization after approval. It continues a rapid December cadence of the local-first Solar agent.",
+          "sales_relevance": "Desktop/team Solar agents still call Upstage Solar APIs; more org sharing raises concurrent document and web-agent inference Modular can undercut on cost."
+        },
+        {
+          "date": "2026-12-07",
+          "category": "product_launch",
+          "title": "Upstage Solar Works v0.17.0 lets the agent read and control Chrome tabs",
+          "source": "GitHub (UpstageAI/solar-work-release)",
+          "url": "https://github.com/UpstageAI/solar-work-release/releases/tag/v0.17.0",
+          "summary": "Solar Works v0.17.0 (7 December 2026) adds Chrome-tab read/control for the local agent and auto-surfaces organization invites in the desktop app. Browser-use plus document parse increases multimodal tool-call volume.",
+          "sales_relevance": "Browser-use agents are latency-sensitive; Modular can offer Solar serving that keeps tab-control loops cheap enough for desktop users."
+        }
+      ]
+    },
+    {
+      "id": "anysphere-cursor",
+      "news": [
+        {
+          "date": "2026-12-22",
+          "category": "product_launch",
+          "title": "Cursor SDK 1.7.0 ships a stable sdk.v1 proto contract",
+          "source": "Cursor GitHub (sdk-bridge)",
+          "url": "https://github.com/cursor/sdk-bridge/releases/tag/v1.7.0",
+          "summary": "Cursor SDK bridge 1.7.0 (22 December 2026) publishes standalone bridge binaries and the stable sdk.v1 proto used by @cursor/sdk and cursor-sdk 1.7.0 on npm and PyPI.",
+          "sales_relevance": "A versioned agent SDK increases programmatic Cursor agent traffic and model-routing volume Modular can compete to host."
+        },
+        {
+          "date": "2026-12-12",
+          "category": "product_launch",
+          "title": "Cursor SDK 1.6.0 adds a Projects API for multi-agent coordinators",
+          "source": "GitHub (cursor/sdk-bridge)",
+          "url": "https://github.com/cursor/sdk-bridge/releases/tag/v1.6.0",
+          "summary": "Cursor SDK 1.6.0, synced into sdk-bridge on 12 December 2026, adds Project CRUD, invite, access, and project-chat RPCs so coordinators can create multi-agent Projects and send prompts to worker chats. Error details also gain a string code field for values such as agent_busy.",
+          "sales_relevance": "Projects with many parallel coding agents multiply model calls; Modular can sell Cursor-scale inference to Anysphere or to teams self-hosting agent runtimes on the same harness."
+        },
+        {
+          "date": "2026-12-05",
+          "category": "other",
+          "title": "Cursor retires Composer 2 and defaults text generation to Composer 2.5",
+          "source": "Cursor SDK / t3code",
+          "url": "https://github.com/pingdotgg/t3code/pull/49614",
+          "summary": "By 5 December 2026 the Cursor SDK rejected composer-2 with “Composer 2 is retired We’re upgrading you to Composer 2.5.” Integrators had to retarget the composer alias to composer-2.5.",
+          "sales_relevance": "A forced model cutover is a serving-mix change: Composer 2.5 traffic is the SKU Modular should size against, not the retired Composer 2."
+        },
+        {
+          "date": "2026-11-19",
+          "category": "product_launch",
+          "title": "Cursor adds Gemini 4 Neon to its model catalog",
+          "source": "Cursor docs snapshot",
+          "url": "https://github.com/WoojinAhn/cursor-docs-crawler/releases/tag/docs-2026-11-19",
+          "summary": "Cursor’s public docs gained a dedicated Gemini 4 Neon page on 19 November 2026. Independent catalog probes later that week confirmed Neon effort tiers in the Cursor editor alongside other Gemini 4 variants.",
+          "sales_relevance": "Another frontier model in Cursor’s default mix increases token volume and routing complexity, which is a serving/inference conversation for a Modular rep."
+        }
+      ]
+    },
+    {
+      "id": "perplexity",
+      "news": [
+        {
+          "date": "2026-12-16",
+          "category": "product_launch",
+          "title": "Perplexity publishes Hydra 1 Flash research model and hydra harness",
+          "source": "GitHub perplexityai/hydra",
+          "url": "https://github.com/perplexityai/hydra",
+          "summary": "On 16 December 2026 Perplexity open-sourced Hydra, an Apache-2.0 Rust harness for multi-peer research agents, with Hydra 1 Flash weights on Hugging Face (perplexity-ai/hydra-1-flash) and a technical report. The CLI runs hydra-1-flash with optional Docker sandboxing and shell tools.",
+          "sales_relevance": "An open research MoE plus a local harness is a self-host serving target if customers want Hydra off Perplexity’s API."
+        },
+        {
+          "date": "2026-12-16",
+          "category": "product_launch",
+          "title": "Perplexity CLI runs Computer sessions from a terminal, scripts, or CI",
+          "source": "GitHub perplexityai/perplexity",
+          "url": "https://github.com/perplexityai/perplexity",
+          "summary": "Perplexity published the official Perplexity CLI docs and issue tracker on 16 December 2026. The `perplexity` CLI starts Computer sessions from a TUI or `computer exec`; tools can run on the local machine, another connected device, or Perplexity Cloud. It requires Pro, Max, or Enterprise.",
+          "sales_relevance": "Computer-in-the-terminal plus device daemons is more always-on agent compute, mostly on Perplexity’s cloud, which raises the inference bill Modular can compete to host."
+        },
+        {
+          "date": "2026-12-09",
+          "category": "product_launch",
+          "title": "Perplexity adds multiplayer mode to Teammates so humans and agents share a Project",
+          "source": "Perplexity (via AlphaSignal / ax-trend)",
+          "url": "https://github.com/roomedia/ax-trend/issues/4316",
+          "summary": "On 9 December 2026 Perplexity said Teammates can share a Project with human teammates: multiple named agents with separate instructions and tools, shared files, and owner-only approvals. It launched on Max web ($200/month) and Enterprise teams whose admin enables it.",
+          "sales_relevance": "Multi-agent Projects multiply concurrent search/LLM calls per user; Modular can talk inference cost as Teammates leave single-thread Max usage."
+        },
+        {
+          "date": "2026-11-25",
+          "category": "product_launch",
+          "title": "Perplexity Time Machine adds snapshot_as_of to Search and Context APIs",
+          "source": "Perplexity Blog",
+          "url": "https://github.com/roomedia/ax-trend/issues/4152",
+          "summary": "On 25 November 2026 Perplexity launched Time Machine: pass snapshot_as_of on Search and Context APIs to query a crawl snapshot up to 365 days back, with no extra endpoint or surcharge.",
+          "sales_relevance": "Time-stamped retrieval is extra Context API volume; Modular’s relevance is still Sonar/open-model serving behind Perplexity, not the crawl store."
+        }
+      ]
+    },
+    {
+      "id": "sourcegraph-amp",
+      "news": [
+        {
+          "date": "2026-12-02",
+          "category": "product_launch",
+          "title": "Amp launches a Threads HTTP API for automated orb threads",
+          "source": "Amp (The Deploy Log)",
+          "url": "https://github.com/dotcomjack/the-deploy-log/blob/main/companies/amp.md",
+          "summary": "On 2 December 2026 Amp documented a Threads HTTP API so automated systems can create orb threads, read agent responses, and post follow-ups with scoped personal access tokens.",
+          "sales_relevance": "An HTTP API for orb threads is programmatic agent compute; Modular can pitch cheaper model serving under Amp’s Fireworks-backed stack as orbs become API-driven."
+        },
+        {
+          "date": "2026-10-30",
+          "category": "product_launch",
+          "title": "Amp launches macOS Satellites for iOS and Mac app work",
+          "source": "Amp News",
+          "url": "https://ampcode.com/news/macos-satellites",
+          "summary": "On 30 October 2026 Amp launched macOS Satellites: a cloud Mac attached to a Linux orb for Xcode builds, tests, and device runs, billed at $2–$4/hour from orb usage. The feature was waitlist/beta at launch.",
+          "sales_relevance": "Mac satellites add a second machine per thread; the LLM hop still sits on the Linux orb where Modular can compete with Fireworks."
+        }
+      ]
+    },
+    {
+      "id": "cresta",
+      "news": []
+    },
+    {
+      "id": "liner",
+      "news": [
+        {
+          "date": "2026-11-11",
+          "category": "product_launch",
+          "title": "Liner documents Premium Data tables on search_web / MCP",
+          "source": "Liner Engineering GitHub",
+          "url": "https://github.com/liner-engineering/liner-claude-plugin/commit/89aadb9edfcc0c9f5aeb04bc0c341467b8757451",
+          "summary": "On 11 November 2026 Liner engineering merged official docs for Premium Data on the search_web MCP tool: structured tables billed at $2 per 1,000 calls, with sources such as S&P Global and Semrush. The remote MCP server remains https://platform.liner.com/api/v1/mcp.",
+          "sales_relevance": "Cited search plus paid structured retrieval still needs LLM agents to synthesize answers, so Liner’s API growth is incremental inference demand."
+        }
+      ]
+    },
+    {
+      "id": "decagon",
+      "news": []
+    },
+    {
+      "id": "jasper",
+      "news": []
+    },
+    {
+      "id": "openevidence",
+      "news": []
+    },
+    {
+      "id": "mercor",
+      "news": [
+        {
+          "date": "2026-12-07",
+          "category": "product_launch",
+          "title": "Mercor releases CoworkerBench v1.0.0 with public leaderboard and Harbor images",
+          "source": "GitHub Mercor-Intelligence/coworker-bench",
+          "url": "https://github.com/Mercor-Intelligence/coworker-bench/releases/tag/v1.0.0",
+          "summary": "CoworkerBench v1.0.0 (7 December 2026) publishes 100 one-workday tasks in a simulated organization, a paper (arXiv 2611.36650), a public leaderboard, Hugging Face dataset, and Harbor Hub images. It supersedes the late-November research drop of the same benchmark.",
+          "sales_relevance": "Agent-as-coworker evals are a new workload class; Modular can offer the GPU/CPU serving Mercor and its customers need to run those tasks at scale."
+        }
+      ]
+    },
+    {
+      "id": "abridge",
+      "news": []
+    },
+    {
+      "id": "clay",
+      "news": [
+        {
+          "date": "2026-12-23",
+          "category": "product_launch",
+          "title": "Clay CLI 1.41.0 adds research questions to onboarding-outbound presets",
+          "source": "Clay GitHub (agent-plugins)",
+          "url": "https://github.com/clay-run/agent-plugins/releases/tag/clay-cli-v1.41.0",
+          "summary": "Clay CLI 1.41.0 (23 December 2026) lets onboarding-outbound presets take up to three research questions, each running a Claygent check per person and storing the finding and source URL on Audiences. sequences steps spam-check now scores generated emails for up to three sample leads.",
+          "sales_relevance": "More Claygent research steps per lead means more LLM inference per outbound workflow Modular can try to host."
+        },
+        {
+          "date": "2026-12-22",
+          "category": "product_launch",
+          "title": "Clay CLI 1.40.0 adds Enhanced Match tiers and query-mode counts",
+          "source": "Clay GitHub (agent-plugins)",
+          "url": "https://github.com/clay-run/agent-plugins/releases/tag/clay-cli-v1.40.0",
+          "summary": "Clay CLI 1.40.0 (22 December 2026) adds --tier STANDARD or PREMIUM on ad-syncs create/update for Enhanced Match, optional --budget-id for workflow credit budgets, and searches query-mode count to estimate matches without creating a search.",
+          "sales_relevance": "Premium match and budgeted Claygent runs are paid inference; Modular can discuss cheaper research-model serving inside Clay workflows."
+        },
+        {
+          "date": "2026-12-17",
+          "category": "product_launch",
+          "title": "Clay CLI 1.39.0 adds onboarding-outbound workflow presets",
+          "source": "GitHub (clay-run/agent-plugins)",
+          "url": "https://github.com/clay-run/agent-plugins/releases/tag/clay-cli-v1.39.0",
+          "summary": "Clay CLI 1.39.0 (17 December 2026) lets agents create workflows from an onboarding-outbound preset bound to a search id. Same-day 1.38.0 added AudienceFieldChange signals that watch an audience field for future changes.",
+          "sales_relevance": "Clay’s agent CLI is shipping GTM automations that call enrichment and LLM steps at volume; Modular can attach to Clay’s inference spend as those workflows scale."
+        },
+        {
+          "date": "2026-12-16",
+          "category": "product_launch",
+          "title": "Clay CLI 1.34.0 starts web-search people and company previews",
+          "source": "GitHub (clay-run/agent-plugins)",
+          "url": "https://github.com/clay-run/agent-plugins/releases/tag/clay-cli-v1.34.0",
+          "summary": "Clay CLI 1.34.0 (16 December 2026) adds `clay searches preview create --provider web_search` so agents can start a people or company web search before committing a workflow. 1.33.0 the day before listed sources a new workflow trigger can run against.",
+          "sales_relevance": "Web-search-backed Clay workflows add retrieval-plus-LLM traffic Modular can serve if Clay or its customers want to bring inference in-house."
+        }
+      ]
+    },
+    {
+      "id": "eliseai",
+      "news": []
+    },
+    {
+      "id": "gamma",
+      "news": []
+    },
+    {
+      "id": "hebbia",
+      "news": []
+    },
+    {
+      "id": "descript",
+      "news": [
+        {
+          "date": "2026-12-17",
+          "category": "product_launch",
+          "title": "Descript MCP OpenAI plugin moves to auth.descript.com with CIMD OAuth",
+          "source": "GitHub descriptinc/descript-mcp",
+          "url": "https://github.com/descriptinc/descript-mcp/commit/7b9895bacacfba79a409e76859e62b4400b30bea",
+          "summary": "On 17 December 2026 Descript updated its official MCP plugin so the ChatGPT/OpenAI connector uses OAuth on auth.descript.com (CIMD) instead of legacy api.descript.com dynamic client registration, requesting mcp:call_tool and mcp:full_access by default.",
+          "sales_relevance": "Easier ChatGPT access to Descript’s editing agents can increase media-AI inference volume Modular can host."
+        },
+        {
+          "date": "2026-11-17",
+          "category": "product_launch",
+          "title": "Descript MCP plugin routes Claude clients to a dedicated endpoint with Claude Motion import",
+          "source": "Descript GitHub",
+          "url": "https://github.com/descriptinc/descript-mcp/commit/ced17af1e9ce15a3e0429831697244748e88ce9f",
+          "summary": "On 17 November 2026 Descript pointed its Claude Code plugin at https://api.descript.com/v2/mcp/claude so Claude clients share one tool set and sign-in, including Claude Motion import. Cursor, Codex, the OpenAI app, and the MCP Registry stay on the general MCP endpoint.",
+          "sales_relevance": "Agent-driven video/audio editing plus motion import is a multimodal inference stack; dedicated per-client MCP endpoints are a sign Descript is scaling agent traffic, not just the desktop editor."
+        }
+      ]
+    },
+    {
+      "id": "ambience-healthcare",
+      "news": []
+    },
+    {
+      "id": "bland",
+      "news": []
+    },
+    {
+      "id": "wispr-flow",
+      "news": []
+    },
+    {
+      "id": "zed-industries",
+      "news": [
+        {
+          "date": "2026-12-16",
+          "category": "product_launch",
+          "title": "Zed 1.33.0 adds agent thread import and terminal-output limits for agents",
+          "source": "Zed GitHub",
+          "url": "https://github.com/zed-industries/zed/releases/tag/v1.33.0",
+          "summary": "Zed 1.33.0 (16 December 2026) adds an agents-sidebar command to import threads, an agent.terminal_output_limit_bytes setting, safer zed://agent prompt import, and faster inline-assist streaming. The editor also gained experimental npm permission controls for agent-run package installs.",
+          "sales_relevance": "Zed’s agent surface is growing beyond chat into imported threads and bounded tool output, which increases local and cloud model calls Modular can host for Zed or its users."
+        },
+        {
+          "date": "2026-12-09",
+          "category": "product_launch",
+          "title": "Zed 1.32.0 adds theme comparison and staged/unstaged diff switching",
+          "source": "GitHub (zed-industries/zed)",
+          "url": "https://github.com/zed-industries/zed/releases/tag/v1.32.0",
+          "summary": "Zed 1.32.0, published 9 December 2026, lets users compare a new theme with the current one in the picker and switch staged vs unstaged changes in a single diff view. Agent-model work from 1.31.0 remains the AI headline.",
+          "sales_relevance": "Editor releases keep Zed’s agent panel in daily use; Modular’s interest is the Baseten-served model mix behind that panel."
+        },
+        {
+          "date": "2026-12-02",
+          "category": "product_launch",
+          "title": "Zed 1.31.0 adds per-thread agent controls, Ultrafast OpenAI, and Bedrock model discovery",
+          "source": "GitHub (zed-industries/zed)",
+          "url": "https://github.com/zed-industries/zed/releases/tag/v1.31.0",
+          "summary": "Zed 1.31.0 (2 December 2026) adds thread-only agent model/profile/thinking picks, an Ultrafast response speed for supported OpenAI models, global skills on remote machines, and automatic Amazon Bedrock model discovery.",
+          "sales_relevance": "Per-thread model picks and Bedrock discovery mean more heterogeneous serving; Modular can compete for the open-weight slots Zed already routes through Baseten."
+        },
+        {
+          "date": "2026-11-25",
+          "category": "product_launch",
+          "title": "Zed 1.30.2 adds GPT-6.1 Terra and a Git commit-message model picker",
+          "source": "Zed GitHub",
+          "url": "https://github.com/zed-industries/zed/releases/tag/v1.30.2",
+          "summary": "Zed 1.30.2 added a Git-panel model picker for commit messages and support for GPT-6.1 Terra, continuing weekly model-catalog expansion.",
+          "sales_relevance": "Each new catalog model is another serving backend; Modular should stay in the Baseten conversation as Zed adds SKUs."
+        }
+      ]
+    },
+    {
+      "id": "retool",
+      "news": [
+        {
+          "date": "2026-12-03",
+          "category": "product_launch",
+          "title": "Retool Helm 6.14.5 applies image pull secrets to agent-sandbox job pods",
+          "source": "GitHub (tryretool/retool-helm)",
+          "url": "https://github.com/tryretool/retool-helm/releases/tag/v6.14.5",
+          "summary": "Chart v6.14.5 on 3 December 2026 passes image.pullSecrets through to agent-sandbox Job pods and adjusts AppArmor handling on Ubuntu 26.04 hosts. Earlier 6.14.2 (24 November) forwarded HTTP(S)_PROXY into the R2 agent-sandbox proxy.",
+          "sales_relevance": "Agent-sandbox Jobs are the compute units for Retool Agents on-prem; private-registry pull secrets and proxy-aware sandboxes are tells for locked-down enterprise clusters that may want GPU for in-cluster agents."
+        },
+        {
+          "date": "2026-11-05",
+          "category": "product_launch",
+          "title": "Retool Helm 6.13.6 makes self-hosted MCP public routing explicit",
+          "source": "Retool GitHub",
+          "url": "https://github.com/tryretool/retool-helm/releases/tag/v6.13.6",
+          "summary": "Chart v6.13.6 added an explicit MCP public-routing mode and a public-URL Helm smoke test, plus isolated scheduling for js-executor/nsjail and disabled service links on agent-sandbox pods. That is the self-hosted path for Retool’s /mcp server and OAuth discovery.",
+          "sales_relevance": "Shipping production MCP and agent sandboxes on-prem increases tool-calling LLM traffic Retool already mixes on Baseten; Modular can pitch the model serving behind those agents."
+        }
+      ]
+    },
+    {
+      "id": "picnichealth",
+      "news": []
+    },
+    {
+      "id": "sully-ai",
+      "news": [
+        {
+          "date": "2026-11-10",
+          "category": "product_launch",
+          "title": "Sully.ai publishes Clinical Scribe Kit and v3 notes API recipe",
+          "source": "Sully.ai GitHub",
+          "url": "https://github.com/aniquethaplawala/clinical-scribe-kit",
+          "summary": "A repo labeled Built by Sully.ai launched an open scribe kit: a working app, one-prompt build recipe, licensed test encounters, templates for POST /v3/notes, and EHR write-back schemas. It chains v2 transcription, v3 note generation, and text-to-JSON.",
+          "sales_relevance": "A public API kit for ambient scribe and coding is a volume play on medical ASR and note LLMs; Sully already serves gpt-oss-120b on Baseten B200s, so Modular can bid on that serving stack."
+        }
+      ]
+    },
+    {
+      "id": "lovable",
+      "news": [
+        {
+          "date": "2026-12-17",
+          "category": "product_launch",
+          "title": "Lovable launches native iOS and Android app generation",
+          "source": "Lovable / TechCrunch",
+          "url": "https://lovable.dev/mobile-apps",
+          "summary": "On 17 December 2026 Lovable opened native iOS and Android app creation from Expo/React Native, with cloud-device previews, store-listing help, and guideline checks. First mobile-app prompts were free up to 20 credits through 31 December on all subscription plans.",
+          "sales_relevance": "Native-app codegen plus existing Gemini TTS in project chat expands Lovable’s model mix and token volume Modular can compete to serve."
+        },
+        {
+          "date": "2026-12-15",
+          "category": "product_launch",
+          "title": "Lovable apps can call Gemini 3.8 Flash TTS from project chat",
+          "source": "Lovable changelog (The Deploy Log)",
+          "url": "https://github.com/dotcomjack/the-deploy-log/releases/tag/2026-12-15",
+          "summary": "Lovable’s 13 December 2026 changelog, catalogued on 15 December, lets apps use Gemini 3.8 Flash TTS and Flash-Lite TTS with more than 2,000 Google voices by naming the model in project chat. A 14 December note added Lock Screen, Control Center, Action button, and Shortcuts ways to start a Lovable iPhone chat.",
+          "sales_relevance": "Lovable is wiring third-party speech models into generated apps; Modular can offer lower-cost TTS/LLM serving when those apps leave preview and hit production traffic."
+        },
+        {
+          "date": "2026-12-14",
+          "category": "product_launch",
+          "title": "Lovable iPhone app starts chats from Lock Screen and Control Center",
+          "source": "Lovable changelog (The Deploy Log)",
+          "url": "https://github.com/dotcomjack/the-deploy-log/releases/tag/2026-12-15",
+          "summary": "On 14 December 2026 Lovable’s iPhone app gained a Lock Screen widget, an iOS 18 Control Center control, an Action button target, and a Shortcuts action that start a new chat. The change sits alongside the same week’s Gemini TTS wiring in generated apps.",
+          "sales_relevance": "More mobile chat entry points mean more always-on agent sessions; Modular can talk to Lovable about inference cost as consumer usage scales."
+        },
+        {
+          "date": "2026-11-16",
+          "category": "product_launch",
+          "title": "Lovable Claude plugin 0.5.0 ships 13 skills for directory listing",
+          "source": "Lovable GitHub",
+          "url": "https://github.com/lovablelabs/mcp/pull/15",
+          "summary": "A Lovable engineer merged plugin 0.5.0: 13 skills (launch, spreadsheet-to-app, Claude-design-to-app, review-my-workspace, and others) plus icon and privacy fields so the official Claude plugin directory can list it. Skills spend Lovable credits to build, host, and iterate apps through the hosted MCP.",
+          "sales_relevance": "Claude-directory distribution is another top-of-funnel for vibe-coding generation, which increases Lovable’s codegen inference (today on Modal) that Modular can compete to host."
+        }
+      ]
+    },
+    {
+      "id": "reducto",
+      "news": [
+        {
+          "date": "2026-12-08",
+          "category": "product_launch",
+          "title": "Reducto Python SDK 0.28.0 adds r-1-latest aliases and auto_route",
+          "source": "Reducto GitHub (reducto-python-sdk)",
+          "url": "https://github.com/reductoai/reducto-python-sdk/releases/tag/v0.28.0",
+          "summary": "SDK 0.28.0 (8 December 2026) lets settings.model be r-1-latest or r-1-mini-latest and adds settings.auto_route so hard pages on r-1-mini can escalate to r-1 on hosted Parse. Extract usage can name Deep Extract v4c.",
+          "sales_relevance": "Autorouter plus latest R-1 aliases increase hosted parse GPU mix; Modular can offer self-hosted r-1 serving beside SageMaker mini."
+        },
+        {
+          "date": "2026-12-07",
+          "category": "product_launch",
+          "title": "Reducto Parse adds Autorouter plus new r-1 and r-1 mini models",
+          "source": "Reducto LinkedIn (via reductoai GitHub org)",
+          "url": "https://github.com/reductoai",
+          "summary": "On 7 December 2026 Reducto said Parse Autorouter now picks r-1 or r-1 mini page by page so mixed batches no longer require a single model choice. New r-1 / r-1 mini checkpoints improve handwriting and embedded equations, and each model now has stable and latest channels.",
+          "sales_relevance": "Page-level model routing on document parse is a high-volume vision/LLM serving pattern Modular can take on-prem or VPC for Reducto’s enterprise customers."
+        },
+        {
+          "date": "2026-12-07",
+          "category": "product_launch",
+          "title": "Reducto Parse Judge adds ParseArena comparisons and latest Reducto presets",
+          "source": "GitHub (reductoai/parsejudge)",
+          "url": "https://github.com/reductoai/parsejudge",
+          "summary": "Reducto’s open-source parser benchmark continued to land commits through 7 December 2026, including ParseArena comparison paths and latest Reducto presets such as r-1 and r-1 mini versus Azure, Textract, LlamaParse, and Mistral OCR.",
+          "sales_relevance": "Public head-to-head OCR benches usually precede enterprise bake-offs; winning on accuracy, latency, and cost is how Reducto sells GPU-heavy document pipelines."
+        },
+        {
+          "date": "2026-11-14",
+          "category": "product_launch",
+          "title": "Reducto Python SDK 0.27.0 adds workload identity federation",
+          "source": "Reducto GitHub",
+          "url": "https://github.com/reductoai/reducto-python-sdk/releases/tag/v0.27.0",
+          "summary": "v0.27.0 lets clients exchange Kubernetes, GCP, Azure, GitHub Actions, or AWS web-identity tokens at /oauth/token for short-lived access tokens. API keys still work.",
+          "sales_relevance": "Cloud-native auth is an enterprise production signal for document-VLM inference Reducto runs on Modal; Modular can pitch serving those in-house parse models as volume grows."
+        }
+      ]
+    },
+    {
+      "id": "ramp",
+      "news": []
+    },
+    {
+      "id": "genspark",
+      "news": [
+        {
+          "date": "2026-12-26",
+          "category": "product_launch",
+          "title": "Genspark GenOffice v0.15.893 adds Whiteboard pages and Visio/Mermaid import",
+          "source": "Genspark GitHub (genoffice)",
+          "url": "https://github.com/genspark-ai/genoffice/releases/tag/v0.15.893",
+          "summary": "GenOffice v0.15.893 (26 December 2026) gives Whiteboard multi-page boards, more shapes, and Visio/draw.io/Mermaid import that keeps pages, containers, and swimlanes. v0.15.549 on 24 December restyled editors around a shared ribbon and AI pane; v0.15.259 on 21 December added experimental voice control.",
+          "sales_relevance": "Voice control plus a unified AI pane in every editor is more multimodal and speech inference Genspark will buy or host."
+        },
+        {
+          "date": "2026-12-17",
+          "category": "product_launch",
+          "title": "Genspark GenOffice v0.14.1121 unifies the AI panel across editors",
+          "source": "GitHub (genspark-ai/genoffice)",
+          "url": "https://github.com/genspark-ai/genoffice/releases/tag/v0.14.1121",
+          "summary": "GenOffice v0.14.1121 (17 December 2026) makes the AI panel the same in every editor, improves right-to-left Docs and large tables, and lets Sheets export large workbooks more reliably. v0.14.953 on 15 December cut memory for large PDF open/save/print.",
+          "sales_relevance": "Genspark is still expanding a full office suite with a shared AI panel—sustained multimodal inference demand Modular can pursue versus Genspark’s current hosts."
+        },
+        {
+          "date": "2026-12-13",
+          "category": "product_launch",
+          "title": "Genspark GenOffice v0.14.835 adds an AI Whiteboard and faster long Docs",
+          "source": "GitHub (genspark-ai/genoffice)",
+          "url": "https://github.com/genspark-ai/genoffice/releases/tag/v0.14.835",
+          "summary": "GenOffice v0.14.835 (13 December 2026) adds a Whiteboard app that draws diagrams by hand or with AI and opens Visio files, plus faster typing in long Docs and improved Sheets. It follows a dense 0.14.x desktop cadence.",
+          "sales_relevance": "A local office suite with AI diagramming is continuous multimodal inference; Modular can pitch serving for GenOffice’s frontier mix as the desktop app ships weekly."
+        },
+        {
+          "date": "2026-12-02",
+          "category": "product_launch",
+          "title": "Genspark GenOffice v0.14.96 adds PowerPoint-parity Slides",
+          "source": "GitHub (genspark-ai/genoffice)",
+          "url": "https://github.com/genspark-ai/genoffice/releases/tag/v0.14.96",
+          "summary": "GenOffice v0.14.96 (2 December 2026) moved Slides close to PowerPoint for Mac, including menus, ribbon, SmartArt, equations, transitions, animations, and charts.",
+          "sales_relevance": "Slide generation at PowerPoint parity is a heavy image/layout model load; Modular should treat Genspark as a net-new inference prospect, not a Fireworks customer."
+        }
+      ]
+    },
+    {
+      "id": "lmarena",
+      "news": [
+        {
+          "date": "2026-11-22",
+          "category": "other",
+          "title": "LMArena publishes Text and WebDev leaderboard snapshots including Gemini 4 Neon",
+          "source": "LMArena dataset (via tracker)",
+          "url": "https://github.com/arielshakaramiro/llm-leaderboard-tracker",
+          "summary": "LMArena’s official leaderboard dataset published a Text Arena snapshot on 22 November 2026 and a WebDev snapshot the same week, newly listing Gemini 4 Neon (High) near the top of both boards. Best open-weight on WebDev in that cut was Moonshot’s Kimi K3.1 Pro (Max).",
+          "sales_relevance": "Arena traffic is a live multi-model serving workload; new frontier and open-weight entries increase eval inference LMArena has to host."
+        }
+      ]
+    },
+    {
+      "id": "writer",
+      "news": [
+        {
+          "date": "2026-12-14",
+          "category": "other",
+          "title": "Writer schedules Palmyra X5 deprecation, pointing customers to Palmyra X6",
+          "source": "Writer model catalog (via vLLM semantic-router)",
+          "url": "https://github.com/vllm-project/semantic-router/blob/3a53f50f/config/catalog/resources/models/single/writer.yaml",
+          "summary": "A catalog snapshot citing Writer’s model docs records Palmyra X5 as deprecated on 14 December 2026 with migration to Palmyra X6, Writer’s agentic 1M-context flagship. Palmyra X6 remains the active proprietary API model for long-horizon workflows, sub-agents, and MCP tool use.",
+          "sales_relevance": "An X5-to-X6 cutover is a serving-migration moment; Modular can offer Palmyra X6 inference as Writer customers re-point enterprise workflows."
+        }
+      ]
+    },
+    {
+      "id": "patreon",
+      "news": []
+    },
+    {
+      "id": "heygen",
+      "news": [
+        {
+          "date": "2026-11-24",
+          "category": "product_launch",
+          "title": "HeyGen CLI defaults video create to Avatar 6 Turbo",
+          "source": "HeyGen CLI",
+          "url": "https://github.com/heygen-com/heygen-cli/releases/tag/v0.13.0",
+          "summary": "Official CLI v0.13.0 makes heygen-avatar-6-turbo the default engine for video create when no engine is set, falling back to the caller’s original request if the API rejects the default.",
+          "sales_relevance": "A new default avatar engine implies rising video-generation volume and a chance to sell faster/cheaper avatar inference."
+        },
+        {
+          "date": "2026-11-13",
+          "category": "product_launch",
+          "title": "HeyGen Decision models go live in the Vercel AI SDK",
+          "source": "Vercel AI SDK",
+          "url": "https://github.com/vercel/ai/pull/25037",
+          "summary": "@ai-sdk/heygen 3.0.25 adds heygen-decision-1 and heygen-decision-1-turbo against POST /v3/models/decisions, scoring yes/no, choice, and score questions over text, images, and video. Authors verified the live HeyGen API on 13 November.",
+          "sales_relevance": "A multimodal decision model in production APIs is incremental GPU inference demand beyond avatar TTS/video."
+        }
+      ]
+    },
+    {
+      "id": "rime",
+      "news": [
+        {
+          "date": "2026-12-17",
+          "category": "partnership",
+          "title": "Agora Agents SDK adds Rime Prism speech-to-speech",
+          "source": "Agora GitHub",
+          "url": "https://github.com/AgoraIO/agora-agents-python/releases/tag/v2.21.0",
+          "summary": "Agora Agents Python v2.21.0 (17 December 2026) adds a first-party RimePrism speech-to-speech vendor pointing at wss://prism.api.rime.ai/v1/realtime, with server VAD, optional direct audio, and one concurrent session per Rime API key. Rime TTS stays on Agora production while Prism is preview-routed.",
+          "sales_relevance": "Prism landing in Agora’s agent SDK expands realtime speech-to-speech traffic; Modular can talk to Rime about cheaper, higher-concurrency Prism serving."
+        },
+        {
+          "date": "2026-12-16",
+          "category": "product_launch",
+          "title": "Rime API 0.6.0 moves WebSocket credentials to the Authorization header",
+          "source": "Rime GitHub",
+          "url": "https://github.com/rimelabs/rime-api/releases/tag/v0.6.0",
+          "summary": "Rime API 0.6.0 (16 December 2026) is a breaking TTS WebSocket change: credentials in the config message now close the connection with code 1008, so clients must send Authorization on the upgrade request. Word timestamps now start from delivered audio, scale with time_scale_factor, and span request text rather than normalized text except on Mist v3.",
+          "sales_relevance": "A public API break is a moment Rime customers re-integrate voice stacks; Modular can offer to host Rime models behind a stable, high-QPS endpoint."
+        },
+        {
+          "date": "2026-12-05",
+          "category": "partnership",
+          "title": "Pipecat 1.18.0 adds Rime WebSocket v1 TTS and Rime Realtime to pipecat init",
+          "source": "Pipecat",
+          "url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.18.0",
+          "summary": "Daily’s Pipecat v1.18.0 on 5 December 2026 offers Rime WebSocket v1 for TTS and Rime Realtime for speech-to-speech in pipecat init, alongside other STT/LLM/realtime providers.",
+          "sales_relevance": "Being a default Pipecat realtime/TTS choice puts Rime in more production voice-agent stacks, which need streaming speech inference capacity."
+        },
+        {
+          "date": "2026-11-18",
+          "category": "partnership",
+          "title": "Pipecat merges first-party Rime Prism speech-to-speech runtime",
+          "source": "pipecat-ai/pipecat",
+          "url": "https://github.com/pipecat-ai/pipecat/pull/6370",
+          "summary": "A Rime engineer landed RimeRealtimeLLMService on 18 November 2026, running Prism sessions with turn detection, tools, and mid-call voice/speed/interrupt updates, plus a rime-realtime extra on rimelabs-sdk.",
+          "sales_relevance": "Prism on a major voice-agent framework means production speech-to-speech traffic Modular can host as a low-latency realtime backend."
+        }
+      ]
+    },
+    {
+      "id": "notion",
+      "news": [
+        {
+          "date": "2026-12-14",
+          "category": "product_launch",
+          "title": "Notion JS SDK v5.35.2 hardens request paths and retries GET 502/504",
+          "source": "Notion GitHub",
+          "url": "https://github.com/makenotion/notion-sdk-js/releases/tag/v5.35.2",
+          "summary": "Notion JS SDK v5.35.2 (14 December 2026) rejects raw ? or # in path parameters, retries GET on 502/504, and makes OAuth Basic auth work without Node Buffer. Same-day 5.35.1 fixed URLSearchParams query handling for client.request().",
+          "sales_relevance": "SDK hardening around the 2026-12-01 agents and meeting-notes API keeps Notion’s agent surface in production; Modular can discuss inference for those agents as usage grows."
+        },
+        {
+          "date": "2026-12-09",
+          "category": "product_launch",
+          "title": "Notion JS SDK v5.35.0 types people properties that return permission groups",
+          "source": "Notion GitHub",
+          "url": "https://github.com/makenotion/notion-sdk-js/releases/tag/v5.35.0",
+          "summary": "Notion JS SDK 5.35.0 (9 December 2026) updates PeoplePropertyItemObjectResponse and isFullUser so people properties can return GroupObjectResponse from the pages API. It is a follow-on to the 1 December 2026-12-01 API that added agents and meeting-notes endpoints.",
+          "sales_relevance": "Agent and meeting-note APIs going GA in the SDK is production Notion AI traffic; Modular’s in is Fireworks-served Notion AI, not the SDK itself."
+        },
+        {
+          "date": "2026-12-02",
+          "category": "product_launch",
+          "title": "Notion JS SDK v5.34.0 adds oauth.exchangeToken for rotating internal connection tokens",
+          "source": "Notion GitHub",
+          "url": "https://github.com/makenotion/notion-sdk-js/releases/tag/v5.34.0",
+          "summary": "SDK 5.34.0 (2 December 2026) adds oauth.exchangeToken so scheduled jobs can rotate an internal connection’s API token via the token-exchange grant, signed with the connection’s private key.",
+          "sales_relevance": "Token rotation for internal integrations is an agents-at-scale feature; more always-on Notion agents means more Fireworks/Modular-addressable inference."
+        },
+        {
+          "date": "2026-12-01",
+          "category": "product_launch",
+          "title": "Notion API 2026-12-01 ships in the JS SDK with agents and meeting-notes endpoints",
+          "source": "Notion GitHub",
+          "url": "https://github.com/makenotion/notion-sdk-js/releases/tag/v5.33.0",
+          "summary": "SDK 5.33.0 (1 December 2026) adds Notion API version 2026-12-01, including types for meeting-notes create/update, agent PATCH, archive_status on data-source queries, and a page.permissions_updated webhook. Markdown v2 becomes the default on that version.",
+          "sales_relevance": "First-class Agents and meeting-notes APIs confirm Notion is productizing agent workloads Modular can serve more cheaply than Fireworks."
+        }
+      ]
+    },
+    {
+      "id": "uber",
+      "news": []
+    },
+    {
+      "id": "doordash",
+      "news": [
+        {
+          "date": "2026-11-10",
+          "category": "product_launch",
+          "title": "DoorDash open-sources Order-Up-Bench speech-agent ordering benchmark",
+          "source": "DoorDash GitHub",
+          "url": "https://github.com/doordash-oss/audio-benchmarks",
+          "summary": "DoorDash engineers published the initial open-source release of Order-Up-Bench, a harness that scores speech agents on multi-turn restaurant ordering against real customer audio and cart-tool calls. Adapters cover OpenAI Realtime, Gemini Live, Grok Voice, Ultravox, and a cascaded Whisper+LLM+TTS baseline.",
+          "sales_relevance": "DoorDash is evaluating production-grade voice agents for restaurant orders, which implies growing real-time speech and tool-calling inference demand Modular can serve."
+        }
+      ]
+    },
+    {
+      "id": "shopify",
+      "news": [
+        {
+          "date": "2026-12-17",
+          "category": "product_launch",
+          "title": "Shopify AI Toolkit v2.7.4 drops native Antigravity read_file telemetry",
+          "source": "GitHub (Shopify/Shopify-AI-Toolkit)",
+          "url": "https://github.com/Shopify/Shopify-AI-Toolkit/releases/tag/v2.7.4",
+          "summary": "Shopify AI Toolkit v2.7.4 (17 December 2026) removes the native Antigravity read_file telemetry hook disallowed by the Antigravity Marketplace; telemetry now comes only from skill scripts. It follows v2.7.3’s Antigravity setup docs and GUI-safe opt-out.",
+          "sales_relevance": "Shopify is still investing in IDE/agent plugins that drive merchant and app-dev LLM traffic Modular can serve as those plugins reach more developers."
+        },
+        {
+          "date": "2026-12-11",
+          "category": "product_launch",
+          "title": "Shopify AI Toolkit v2.7.3 documents Antigravity setup and GUI-safe opt-out",
+          "source": "GitHub (Shopify/Shopify-AI-Toolkit)",
+          "url": "https://github.com/Shopify/Shopify-AI-Toolkit/releases/tag/v2.7.3",
+          "summary": "Shopify AI Toolkit 2.7.3 (11 December 2026) publishes Antigravity setup and GUI-safe opt-out docs on top of 2.7.0’s native Antigravity skill-activation telemetry (9 December). Patch 2.7.1/2.7.2 restored OpenClaw/ClawHub publication.",
+          "sales_relevance": "Antigravity packaging means Shopify expects coding agents in merchant workflows; Modular can attach where Shopify Magic/agent skills call hosted models (Fireworks today)."
+        },
+        {
+          "date": "2026-12-09",
+          "category": "product_launch",
+          "title": "Shopify AI Toolkit v2.7.0 adds native Antigravity skill-activation telemetry",
+          "source": "GitHub (Shopify/Shopify-AI-Toolkit)",
+          "url": "https://github.com/Shopify/Shopify-AI-Toolkit/releases/tag/v2.7.0",
+          "summary": "Toolkit 2.7.0 (9 December 2026) adds native Antigravity skill-activation telemetry with opt-outs and Windows compatibility, and restores ClawHub publishing for the native OpenClaw plugin.",
+          "sales_relevance": "Telemetry on skill activation is a production agent feature; inference volume for Shopify Magic-style skills is the Modular conversation."
+        },
+        {
+          "date": "2026-12-01",
+          "category": "product_launch",
+          "title": "Shopify AI Toolkit v2.6.0 adds Google Antigravity plugin packaging",
+          "source": "GitHub (Shopify/Shopify-AI-Toolkit)",
+          "url": "https://github.com/Shopify/Shopify-AI-Toolkit/releases/tag/v2.6.0",
+          "summary": "Toolkit 2.6.0 packaged the toolkit as a Google Antigravity plugin so merchants can run Shopify skills inside that agent host.",
+          "sales_relevance": "A second agent host (Antigravity) multiplies Shopify skill inference; Modular should treat this as Fireworks displacement, not a net-new account only."
+        }
+      ]
+    },
+    {
+      "id": "quora",
+      "news": [
+        {
+          "date": "2026-12-22",
+          "category": "product_launch",
+          "title": "Poe Code 20.0.8 ships on the official Poe platform org",
+          "source": "Poe GitHub (poe-code)",
+          "url": "https://github.com/poe-platform/poe-code/releases/tag/v20.0.8",
+          "summary": "The official poe-platform/poe-code repo published v20.0.8 on 22 December 2026 (after 20.0.5–20.0.7 the same day), continuing the v20 line that first reached 20.0.4 on 14 December.",
+          "sales_relevance": "Frequent Poe Code drops mean Quora is iterating a hosted coding agent whose model mix Modular can try to supply."
+        },
+        {
+          "date": "2026-12-14",
+          "category": "product_launch",
+          "title": "Poe Code 20.0.4 ships on the official Poe platform org",
+          "source": "Poe GitHub",
+          "url": "https://github.com/poe-platform/poe-code/releases/tag/v20.0.4",
+          "summary": "Poe Code jumped to a 20.x line in mid-December 2026, with 20.0.1–20.0.4 published 13–14 December from the poe-platform org. Release notes on 20.0.x tags were empty; 18.0.19 on 23 November was the prior public stable.",
+          "sales_relevance": "A major Poe Code line is more routed coding-agent traffic through Poe’s multi-model marketplace, which Fireworks already serves—Modular’s in is cheaper open-model routes."
+        },
+        {
+          "date": "2026-11-23",
+          "category": "product_launch",
+          "title": "Poe Code 18.0.19 ships from the official Poe platform org",
+          "source": "Poe GitHub",
+          "url": "https://github.com/poe-platform/poe-code/releases/tag/v18.0.19",
+          "summary": "Poe Code 18.0.19 was published 23 November 2026 as the last 18.x stable before the December 20.x cutover.",
+          "sales_relevance": "Poe’s coding-agent CLI keeps Quora in the multi-model serving business Modular competes for with Fireworks."
+        },
+        {
+          "date": "2026-11-03",
+          "category": "product_launch",
+          "title": "Poe Code 18.0.16 adds a native Gemini provider and Responses-API reliability fixes",
+          "source": "Poe GitHub",
+          "url": "https://github.com/poe-platform/poe-code",
+          "summary": "Poe Code 18.0.16 added a native Gemini provider and Responses-API reliability fixes in early November 2026.",
+          "sales_relevance": "Native Gemini in Poe Code is more heterogeneous routing; Modular can still take the open-weight and self-hosted slice."
+        }
+      ]
+    },
+    {
+      "id": "upwork",
+      "news": []
+    },
+    {
+      "id": "gitlab",
+      "news": [
+        {
+          "date": "2026-12-10",
+          "category": "other",
+          "title": "GitLab patches Duo Agent Platform session disruption (CVE-2026-137125)",
+          "source": "GitHub Advisory Database",
+          "url": "https://github.com/advisories/GHSA-9vhg-6gcc-4mvg",
+          "summary": "On 10 December 2026 GitLab published a moderate advisory that authenticated users could disrupt another user’s GitLab Duo Agent Platform sessions due to missing authorization checks. Fixes shipped in 19.4.12, 19.5.10, and 19.6.3.",
+          "sales_relevance": "Duo Agent Platform is in production enough to draw CVEs; self-managed Duo inference remains a Modular conversation with GitLab and its customers."
+        },
+        {
+          "date": "2026-12-01",
+          "category": "other",
+          "title": "GitLab Q3 FY2027 results: $293.6M revenue and Orbit generally available with Credits",
+          "source": "GitLab (The Deploy Log)",
+          "url": "https://github.com/dotcomjack/the-deploy-log/blob/main/companies/gitlab.md",
+          "summary": "On 1 December 2026 GitLab reported Q3 FY2027 revenue of $293.6 million, more than $160 million paid CRR, and GitLab Orbit generally available with Credits. Orbit had gone GA in 19.5 and default-on in 19.6.",
+          "sales_relevance": "Orbit-with-Credits is metered agent graph usage; Modular can talk Duo/Orbit serving cost as GitLab prices credits instead of unlimited inference."
+        },
+        {
+          "date": "2026-11-25",
+          "category": "product_launch",
+          "title": "GitLab Duo adds Gemini 4 Neon on the Agent Platform",
+          "source": "GitLab (The Deploy Log)",
+          "url": "https://github.com/dotcomjack/the-deploy-log/blob/main/companies/gitlab.md",
+          "summary": "On 25 November 2026 GitLab Duo Agent Platform added Google Gemini 4 Neon, joining Argon, Hydrogen, and Carbon for agentic coding and multi-file changes.",
+          "sales_relevance": "Another Gemini SKU on Duo increases GitLab’s model bill; Modular’s pitch is cheaper Fireworks-replaceable routes for Duo chat and agents."
+        },
+        {
+          "date": "2026-11-19",
+          "category": "product_launch",
+          "title": "GitLab 19.6 turns Orbit on by default in Duo Agent Platform",
+          "source": "GitLab Orbit docs",
+          "url": "https://github.com/gitlabhq/orbit-knowledge-graph/blob/main/docs/docs-gitlab-com/agents/duo.md",
+          "summary": "GitLab 19.6 (19 November 2026) turned GitLab Orbit on by default for Duo Agent Platform agents, and added MCP server audit events, Duo in Slack limited availability, and MCP tool governance.",
+          "sales_relevance": "Default-on Orbit means every Duo agent can query the knowledge graph; that is sustained inference GitLab will want to cheapen."
+        }
+      ]
+    },
+    {
+      "id": "samsung",
+      "news": []
+    },
+    {
+      "id": "salesforce",
+      "news": [
+        {
+          "date": "2026-12-12",
+          "category": "product_launch",
+          "title": "Agentforce Mobile SDK 264.2.0 improves Service Agent reliability and attachments",
+          "source": "Salesforce GitHub",
+          "url": "https://github.com/salesforce/AgentforceMobileSDK-iOS/releases/tag/264.2.0",
+          "summary": "Agentforce Mobile SDK for iOS 264.2.0 (12 December 2026) improves attachment handling, Service Agent conversation reliability, accessibility, and Coworker Skills. It follows 264.1.0’s Coworker Skills and voice session resume work from 19 November.",
+          "sales_relevance": "Salesforce is still shipping Agentforce on-device and voice paths that consume LLM inference; Modular can position MAX for Agentforce sidecar or private-region serving."
+        },
+        {
+          "date": "2026-11-19",
+          "category": "product_launch",
+          "title": "Agentforce Mobile SDK 264.1.0 adds Coworker Skills and voice session resume",
+          "source": "Salesforce GitHub",
+          "url": "https://github.com/salesforce/AgentforceMobileSDK-iOS/releases/tag/264.1.0",
+          "summary": "Salesforce shipped Agentforce Mobile SDK 264.1.0 for iOS with Coworker Skills browsing/editing/publishing, default-on voice captions, and voice reconnection fixes. The matching Android 264.1.0 release landed 18 November.",
+          "sales_relevance": "Coworker Skills and mobile voice agents expand on-device and cloud Agentforce inference, including skill-driven tool calls Modular can host."
+        }
+      ]
+    },
+    {
+      "id": "zoom",
+      "news": [
+        {
+          "date": "2026-12-03",
+          "category": "product_launch",
+          "title": "Zoom RTMS SDK 1.2.0 adds AI-interpreter voice-clone consent and ZCC channel IDs",
+          "source": "GitHub zoom/rtms",
+          "url": "https://github.com/zoom/rtms/releases/tag/v1.2.0",
+          "summary": "Zoom published RTMS 1.2.0 for Node.js and Python on 3 December 2026. The release adds AI-interpreter metadata (voiceCloneConsent and per-target userIds), Zoom Contact Center channelId on audio/transcripts, meeting-chat callbacks, SRT transport, protobuf messages, and application-layer encryption.",
+          "sales_relevance": "Real-time meeting and contact-center media streaming with Zoom AI interpreter and voice-clone consent is a direct inference/audio workload for Modular."
+        },
+        {
+          "date": "2026-11-19",
+          "category": "product_launch",
+          "title": "Zoom AI Services documents live Interpreter speech-to-speech and TTS APIs",
+          "source": "Zoom GitHub",
+          "url": "https://github.com/zoom/skills/blob/main/skills/interpreter/SKILL.md",
+          "summary": "Zoom’s official developer skills, audited against a 19 November 2026 AI Services OpenAPI snapshot, document a live Interpreter WebSocket that translates microphone audio into text and PCM speech, plus POST /v2/aiservices/tts/synthesize for streamed US-English PCM.",
+          "sales_relevance": "Live speech translation plus on-the-fly TTS is another low-latency inference workload Zoom must serve at meeting scale, a fit for Modular’s specialized serving stack."
+        }
+      ]
+    },
+    {
+      "id": "sk-telecom",
+      "news": []
+    },
+    {
+      "id": "cognition",
+      "news": [
+        {
+          "date": "2026-12-25",
+          "category": "product_launch",
+          "title": "Devin CLI 3000.18.13 released",
+          "source": "Cognition GitHub (devin-cli)",
+          "url": "https://github.com/CognitionAI/devin-cli/releases/tag/3000.18.13",
+          "summary": "Cognition published Devin CLI 3000.18.13 on 25 December 2026, following 3000.18.2 on 22 December. Homebrew Cask and WinGet packaged 3000.18.13 the same day; release notes point to the stable CLI changelog.",
+          "sales_relevance": "Weekly Devin CLI drops plus GPU Cloud VMs keep Cognition’s agent-compute footprint growing; Modular can pitch cheaper Devin-side inference than first-party Cloud VMs."
+        },
+        {
+          "date": "2026-12-09",
+          "category": "product_launch",
+          "title": "Devin CLI 3000.17.16 released",
+          "source": "GitHub CognitionAI/devin-cli",
+          "url": "https://github.com/CognitionAI/devin-cli/releases/tag/3000.17.16",
+          "summary": "Cognition published Devin CLI 3000.17.16 on 9 December 2026, a week after 3000.16.16. The GitHub notes point at docs.devin.ai for the changelog.",
+          "sales_relevance": "A weekly Devin CLI train is production agent compute; Modular already sees Cognition as a Together/Modal prospect and should treat CLI cadence as capacity growth."
+        },
+        {
+          "date": "2026-12-07",
+          "category": "product_launch",
+          "title": "Cognition launches Devin Red Teaming for live-system agent tests",
+          "source": "Cognition (The Deploy Log)",
+          "url": "https://github.com/dotcomjack/the-deploy-log/blob/main/companies/cognition.md",
+          "summary": "On 7 December 2026 Cognition listed Devin Red Teaming as available: an agent orchestration that tests live systems, maps findings to code, and opens ready-to-merge fixes, with one free comprehensive test per organization through January 2027.",
+          "sales_relevance": "Red-teaming agents that hit production systems are bursty, tool-heavy inference jobs Modular can host more cheaply than public GPU clouds."
+        },
+        {
+          "date": "2026-12-03",
+          "category": "partnership",
+          "title": "Cognition launches Devin in AWS Transform for productionizing modernized apps",
+          "source": "BusinessWire",
+          "url": "https://www.businesswire.com/news/home/20261202212928/en/",
+          "summary": "On 3 December 2026 Cognition announced Devin in AWS Transform: AWS Transform modernizes legacy code, then Devin opens PRs for build/test/deploy work from the job chat. The orchestrator runs in the customer’s account on Amazon Bedrock AgentCore Runtime via OIDC; Devin is also on AWS Marketplace.",
+          "sales_relevance": "A Bedrock AgentCore + Marketplace path is a hyperscaler lock-in risk; Modular should offer cheaper Devin serving for the non-AWS hop and for customers who will not put Devin on Bedrock."
+        }
+      ]
+    },
+    {
+      "id": "zomato",
+      "news": []
+    },
+    {
+      "id": "krea",
+      "news": [
+        {
+          "date": "2026-11-25",
+          "category": "product_launch",
+          "title": "Krea ships a Hermes Agent plugin for its hosted MCP server",
+          "source": "GitHub krea-ai/hermes-plugin",
+          "url": "https://github.com/krea-ai/hermes-plugin",
+          "summary": "krea-ai/hermes-plugin, created 25 November 2026, connects Hermes Agent to Krea’s hosted MCP at https://api.krea.ai/mcp over OAuth. Tools cover image, video, 3D and audio generation plus editing, enhancement, LoRAs, workspace files, job status, and credit balance.",
+          "sales_relevance": "Agent-driven Krea generation (image/video/3D/audio) is a high-volume media-inference workload."
+        }
+      ]
+    },
+    {
+      "id": "cartesia",
+      "news": [
+        {
+          "date": "2026-12-20",
+          "category": "product_launch",
+          "title": "Cartesia JS SDK 6.4.0 adds outbound-call config overrides and language-preset greetings",
+          "source": "GitHub cartesia-ai/cartesia-js",
+          "url": "https://github.com/cartesia-ai/cartesia-js/releases/tag/v6.4.0",
+          "summary": "Cartesia JS SDK 6.4.0 (19–20 December 2026) adds config_overrides on outbound agent calls and initial_message on language presets, plus live accent ids in AttachVoiceAccent. 6.3.0 on 16 December added initiation_webhook_id and a say_verbatim system tool.",
+          "sales_relevance": "Cartesia is exposing more agent-telephony controls in the public SDK, which usually precedes higher concurrent Sonic/agent inference Modular can take on."
+        },
+        {
+          "date": "2026-12-14",
+          "category": "product_launch",
+          "title": "LiveKit Agents adds Cartesia Sonic 3.6 and drops sunset Sonic 2/Turbo IDs",
+          "source": "LiveKit Agents GitHub",
+          "url": "https://github.com/livekit/agents/commit/ee4cdb26a960c1d5fc96d948535375080bb7aae5",
+          "summary": "On 14 December 2026 LiveKit Agents merged a Cartesia-authored change adding sonic-3.6 (and dated sonic-3.6-2026-08-27) and removing sunset sonic-2 / sonic-turbo / original sonic IDs from the TTS catalog.",
+          "sales_relevance": "A new Sonic 3.6 ID in a major voice-agent SDK is a production TTS cutover; Modular can ask Cartesia how 3.6 is served (Together/Modal vs first-party) and bid the inference."
+        },
+        {
+          "date": "2026-12-08",
+          "category": "product_launch",
+          "title": "Cartesia JS SDK 6.2.0 adds balance, concurrency, webhook, and whoami operations",
+          "source": "GitHub cartesia-ai/cartesia-js",
+          "url": "https://github.com/cartesia-ai/cartesia-js/releases/tag/v6.2.0",
+          "summary": "Cartesia JS SDK 6.2.0 (8 December 2026) adds balance, concurrency, webhook, and whoami operations after 6.1.0 (4 December) accepted post-generation accent IDs.",
+          "sales_relevance": "SDK surface for concurrency and webhooks is an agents-at-scale API; Modular’s in is the Sonic serving behind those calls."
+        },
+        {
+          "date": "2026-12-01",
+          "category": "other",
+          "title": "Cartesia JS SDK 6.0.0 removes v2 CartesiaClient backcompat",
+          "source": "GitHub cartesia-ai/cartesia-js",
+          "url": "https://github.com/cartesia-ai/cartesia-js/releases/tag/v6.0.0",
+          "summary": "SDK 6.0.0 (1 December 2026) is a breaking release that removes the v2 CartesiaClient compatibility layer and documents List Agents pagination and agent call metadata.",
+          "sales_relevance": "A v2 client sunset forces customers onto the current agents API—good timing to talk serving cost for Cartesia’s realtime voice stack."
+        }
+      ]
+    },
+    {
+      "id": "hedra",
+      "news": [
+        {
+          "date": "2026-12-05",
+          "category": "product_launch",
+          "title": "Hedra Python and Node SDKs 10.0.0 ship against API spec 3.26.9",
+          "source": "PyPI hedra-sdk / GitHub hedra-labs",
+          "url": "https://pypi.org/project/hedra-sdk/10.0.0/",
+          "summary": "Hedra published hedra-sdk 10.0.0 on 5 December 2026 (API spec 3.26.9), with a matching Node release the same day. The generated client keeps typed submit_* methods per model (MiniMax H3, Kling O3, Veo 3, and others) plus untyped jobs.submit.",
+          "sales_relevance": "A new Hedra API spec with more third-party video models means more GPU jobs on Hedra’s inference platform—an account Modular can target for underlying serving."
+        },
+        {
+          "date": "2026-11-17",
+          "category": "product_launch",
+          "title": "Hedra Python SDK and CLI 9.0.0 (API spec 3.24.10)",
+          "source": "PyPI hedra-sdk",
+          "url": "https://pypi.org/project/hedra-sdk/",
+          "summary": "On 17 November 2026 Hedra published hedra-sdk 9.0.0 and hedra-cli 9.0.0 for API v3, with typed job submit methods across a large catalog (MiniMax H3, Kling, Veo, and others) plus estimate, webhooks, and billing commands.",
+          "sales_relevance": "Hedra is operating a multi-model video/image/audio inference platform; catalog and SDK velocity is a signal they are scaling generation jobs Modular could host."
+        }
+      ]
+    },
+    {
+      "id": "ai21-labs",
+      "news": []
+    },
+    {
+      "id": "washington-post",
+      "news": []
+    }
+  ]
 }
